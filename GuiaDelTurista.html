@@ -1,0 +1,1665 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tacna Go | Guía Turística Integral de Tacna</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            tacna: {
+              red: '#8E2420',
+              vino: '#6E1423',
+              light: '#B23A48',
+              gold: '#C59B27',
+              sand: '#D4A373',
+              bg: '#F8F9FA'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      -webkit-tap-highlight-color: transparent;
+    }
+    /* Ocultar scrollbar en tabs horizontales */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    /* Animación suave entre pestañas */
+    .tab-content {
+      display: none;
+      animation: fadeIn 0.28s ease-out;
+    }
+    .tab-content.active {
+      display: block;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    /* Estilo de navegación activa */
+    .nav-item.active {
+      color: #8E2420;
+      font-weight: 700;
+    }
+    .dark .nav-item.active {
+      color: #D4A373;
+    }
+    .desktop-nav-item.active {
+      background-color: #8E2420;
+      color: #ffffff;
+    }
+    .dark .desktop-nav-item.active {
+      background-color: #C59B27;
+      color: #111827;
+    }
+
+    /* Estilos del Modo Editor */
+    body.editor-mode-active {
+      padding-top: 64px;
+    }
+    body.editor-mode-active [contenteditable="true"] {
+      outline: 2px dashed rgba(197, 155, 39, 0.7);
+      outline-offset: 2px;
+      border-radius: 6px;
+      transition: outline-color 0.2s, background-color 0.2s;
+    }
+    body.editor-mode-active [contenteditable="true"]:focus {
+      outline: 2px solid #8E2420;
+      background-color: rgba(197, 155, 39, 0.08);
+    }
+    body.editor-mode-active .editable-card-wrapper {
+      position: relative;
+    }
+    .editor-delete-btn {
+      display: none;
+      position: absolute;
+      top: 8px;
+      right: 8px;
+      z-index: 30;
+      background: rgba(220, 38, 38, 0.92);
+      color: #ffffff;
+      border: none;
+      border-radius: 9999px;
+      width: 28px;
+      height: 28px;
+      font-size: 12px;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+      transition: transform 0.15s;
+    }
+    .editor-delete-btn:hover {
+      transform: scale(1.1);
+      background: rgb(185, 28, 28);
+    }
+    body.editor-mode-active .editor-delete-btn {
+      display: flex;
+    }
+    .editor-add-bar {
+      display: none;
+    }
+    body.editor-mode-active .editor-add-bar {
+      display: flex;
+    }
+  </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:Inter, system-ui, -apple-system, sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0px}.bottom-0{bottom:0px}.left-0{left:0px}.left-4{left:1rem}.right-0{right:0px}.top-0{top:0px}.top-1\/2{top:50%}.z-10{z-index:10}.z-40{z-index:40}.z-50{z-index:50}.z-\[100\]{z-index:100}.z-\[110\]{z-index:110}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:0.25rem}.mb-1\.5{margin-bottom:0.375rem}.mb-2{margin-bottom:0.5rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1rem}.mb-5{margin-bottom:1.25rem}.mb-6{margin-bottom:1.5rem}.mt-0\.5{margin-top:0.125rem}.mt-1{margin-top:0.25rem}.mt-1\.5{margin-top:0.375rem}.mt-2{margin-top:0.5rem}.mt-4{margin-top:1rem}.mt-auto{margin-top:auto}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-10{height:2.5rem}.h-11{height:2.75rem}.h-16{height:4rem}.h-40{height:10rem}.h-44{height:11rem}.h-8{height:2rem}.h-full{height:100%}.min-h-\[340px\]{min-height:340px}.w-10{width:2.5rem}.w-11{width:2.75rem}.w-8{width:2rem}.w-full{width:100%}.max-w-3xl{max-width:48rem}.max-w-7xl{max-width:80rem}.max-w-sm{max-width:24rem}.max-w-xl{max-width:36rem}.flex-1{flex:1 1 0%}.-translate-y-1\/2{--tw-translate-y:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-end{align-items:flex-end}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.justify-around{justify-content:space-around}.gap-0\.5{gap:0.125rem}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-5{gap:1.25rem}.gap-6{gap:1.5rem}.space-y-1\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.375rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.375rem * var(--tw-space-y-reverse))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.space-y-8 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(2rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(2rem * var(--tw-space-y-reverse))}.self-start{align-self:flex-start}.overflow-hidden{overflow:hidden}.scroll-smooth{scroll-behavior:smooth}.whitespace-nowrap{white-space:nowrap}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-b-2{border-bottom-width:2px}.border-t{border-top-width:1px}.border-amber-100{--tw-border-opacity:1;border-color:rgb(254 243 199 / var(--tw-border-opacity, 1))}.border-blue-100{--tw-border-opacity:1;border-color:rgb(219 234 254 / var(--tw-border-opacity, 1))}.border-emerald-100{--tw-border-opacity:1;border-color:rgb(209 250 229 / var(--tw-border-opacity, 1))}.border-gray-100{--tw-border-opacity:1;border-color:rgb(243 244 246 / var(--tw-border-opacity, 1))}.border-gray-200{--tw-border-opacity:1;border-color:rgb(229 231 235 / var(--tw-border-opacity, 1))}.border-gray-300{--tw-border-opacity:1;border-color:rgb(209 213 219 / var(--tw-border-opacity, 1))}.border-orange-100{--tw-border-opacity:1;border-color:rgb(255 237 213 / var(--tw-border-opacity, 1))}.border-red-100{--tw-border-opacity:1;border-color:rgb(254 226 226 / var(--tw-border-opacity, 1))}.border-tacna-gold{--tw-border-opacity:1;border-color:rgb(197 155 39 / var(--tw-border-opacity, 1))}.bg-tacna-bg{--tw-bg-opacity:1;background-color:rgb(248 249 250 / var(--tw-bg-opacity, 1))}.bg-amber-100{--tw-bg-opacity:1;background-color:rgb(254 243 199 / var(--tw-bg-opacity, 1))}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235 / var(--tw-bg-opacity, 1))}.bg-amber-50\/70{background-color:rgb(255 251 235 / 0.7)}.bg-amber-600{--tw-bg-opacity:1;background-color:rgb(217 119 6 / var(--tw-bg-opacity, 1))}.bg-black\/60{background-color:rgb(0 0 0 / 0.6)}.bg-blue-100{--tw-bg-opacity:1;background-color:rgb(219 234 254 / var(--tw-bg-opacity, 1))}.bg-blue-50{--tw-bg-opacity:1;background-color:rgb(239 246 255 / var(--tw-bg-opacity, 1))}.bg-blue-50\/70{background-color:rgb(239 246 255 / 0.7)}.bg-blue-600{--tw-bg-opacity:1;background-color:rgb(37 99 235 / var(--tw-bg-opacity, 1))}.bg-emerald-100{--tw-bg-opacity:1;background-color:rgb(209 250 229 / var(--tw-bg-opacity, 1))}.bg-emerald-50{--tw-bg-opacity:1;background-color:rgb(236 253 245 / var(--tw-bg-opacity, 1))}.bg-emerald-50\/70{background-color:rgb(236 253 245 / 0.7)}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105 / var(--tw-bg-opacity, 1))}.bg-gray-100{--tw-bg-opacity:1;background-color:rgb(243 244 246 / var(--tw-bg-opacity, 1))}.bg-gray-50{--tw-bg-opacity:1;background-color:rgb(249 250 251 / var(--tw-bg-opacity, 1))}.bg-gray-700{--tw-bg-opacity:1;background-color:rgb(55 65 81 / var(--tw-bg-opacity, 1))}.bg-gray-900{--tw-bg-opacity:1;background-color:rgb(17 24 39 / var(--tw-bg-opacity, 1))}.bg-green-100{--tw-bg-opacity:1;background-color:rgb(220 252 231 / var(--tw-bg-opacity, 1))}.bg-green-600{--tw-bg-opacity:1;background-color:rgb(22 163 74 / var(--tw-bg-opacity, 1))}.bg-indigo-100{--tw-bg-opacity:1;background-color:rgb(224 231 255 / var(--tw-bg-opacity, 1))}.bg-indigo-600{--tw-bg-opacity:1;background-color:rgb(79 70 229 / var(--tw-bg-opacity, 1))}.bg-orange-100{--tw-bg-opacity:1;background-color:rgb(255 237 213 / var(--tw-bg-opacity, 1))}.bg-orange-50\/70{background-color:rgb(255 247 237 / 0.7)}.bg-purple-100{--tw-bg-opacity:1;background-color:rgb(243 232 255 / var(--tw-bg-opacity, 1))}.bg-purple-50{--tw-bg-opacity:1;background-color:rgb(250 245 255 / var(--tw-bg-opacity, 1))}.bg-red-100{--tw-bg-opacity:1;background-color:rgb(254 226 226 / var(--tw-bg-opacity, 1))}.bg-red-50{--tw-bg-opacity:1;background-color:rgb(254 242 242 / var(--tw-bg-opacity, 1))}.bg-red-600{--tw-bg-opacity:1;background-color:rgb(220 38 38 / var(--tw-bg-opacity, 1))}.bg-tacna-gold{--tw-bg-opacity:1;background-color:rgb(197 155 39 / var(--tw-bg-opacity, 1))}.bg-tacna-gold\/20{background-color:rgb(197 155 39 / 0.2)}.bg-tacna-gold\/90{background-color:rgb(197 155 39 / 0.9)}.bg-tacna-red{--tw-bg-opacity:1;background-color:rgb(142 36 32 / var(--tw-bg-opacity, 1))}.bg-teal-100{--tw-bg-opacity:1;background-color:rgb(204 251 241 / var(--tw-bg-opacity, 1))}.bg-teal-50{--tw-bg-opacity:1;background-color:rgb(240 253 250 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/80{background-color:rgb(255 255 255 / 0.8)}.bg-white\/95{background-color:rgb(255 255 255 / 0.95)}.bg-gradient-to-br{background-image:linear-gradient(to bottom right, var(--tw-gradient-stops))}.bg-gradient-to-t{background-image:linear-gradient(to top, var(--tw-gradient-stops))}.from-black\/85{--tw-gradient-from:rgb(0 0 0 / 0.85) var(--tw-gradient-from-position);--tw-gradient-to:rgb(0 0 0 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-red-50{--tw-gradient-from:#fef2f2 var(--tw-gradient-from-position);--tw-gradient-to:rgb(254 242 242 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-tacna-red{--tw-gradient-from:#8E2420 var(--tw-gradient-from-position);--tw-gradient-to:rgb(142 36 32 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.via-black\/40{--tw-gradient-to:rgb(0 0 0 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), rgb(0 0 0 / 0.4) var(--tw-gradient-via-position), var(--tw-gradient-to)}.to-amber-50{--tw-gradient-to:#fffbeb var(--tw-gradient-to-position)}.to-tacna-vino{--tw-gradient-to:#6E1423 var(--tw-gradient-to-position)}.to-transparent{--tw-gradient-to:transparent var(--tw-gradient-to-position)}.object-cover{object-fit:cover}.p-1{padding:0.25rem}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3\.5{padding-top:0.875rem;padding-bottom:0.875rem}.pb-24{padding-bottom:6rem}.pb-4{padding-bottom:1rem}.pl-11{padding-left:2.75rem}.pr-4{padding-right:1rem}.pt-3{padding-top:0.75rem}.pt-6{padding-top:1.5rem}.pt-8{padding-top:2rem}.text-left{text-align:left}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-none{line-height:1}.leading-tight{line-height:1.25}.leading-relaxed{line-height:1.625}.tracking-tight{letter-spacing:-0.025em}.tracking-wide{letter-spacing:0.025em}.tracking-wider{letter-spacing:0.05em}.text-gray-800{--tw-text-opacity:1;color:rgb(31 41 55 / var(--tw-text-opacity, 1))}.text-amber-500{--tw-text-opacity:1;color:rgb(245 158 11 / var(--tw-text-opacity, 1))}.text-amber-600{--tw-text-opacity:1;color:rgb(217 119 6 / var(--tw-text-opacity, 1))}.text-amber-800{--tw-text-opacity:1;color:rgb(146 64 14 / var(--tw-text-opacity, 1))}.text-blue-600{--tw-text-opacity:1;color:rgb(37 99 235 / var(--tw-text-opacity, 1))}.text-blue-700{--tw-text-opacity:1;color:rgb(29 78 216 / var(--tw-text-opacity, 1))}.text-blue-800{--tw-text-opacity:1;color:rgb(30 64 175 / var(--tw-text-opacity, 1))}.text-emerald-600{--tw-text-opacity:1;color:rgb(5 150 105 / var(--tw-text-opacity, 1))}.text-emerald-700{--tw-text-opacity:1;color:rgb(4 120 87 / var(--tw-text-opacity, 1))}.text-emerald-800{--tw-text-opacity:1;color:rgb(6 95 70 / var(--tw-text-opacity, 1))}.text-gray-200{--tw-text-opacity:1;color:rgb(229 231 235 / var(--tw-text-opacity, 1))}.text-gray-300{--tw-text-opacity:1;color:rgb(209 213 219 / var(--tw-text-opacity, 1))}.text-gray-400{--tw-text-opacity:1;color:rgb(156 163 175 / var(--tw-text-opacity, 1))}.text-gray-500{--tw-text-opacity:1;color:rgb(107 114 128 / var(--tw-text-opacity, 1))}.text-gray-600{--tw-text-opacity:1;color:rgb(75 85 99 / var(--tw-text-opacity, 1))}.text-gray-700{--tw-text-opacity:1;color:rgb(55 65 81 / var(--tw-text-opacity, 1))}.text-gray-900{--tw-text-opacity:1;color:rgb(17 24 39 / var(--tw-text-opacity, 1))}.text-green-700{--tw-text-opacity:1;color:rgb(21 128 61 / var(--tw-text-opacity, 1))}.text-indigo-700{--tw-text-opacity:1;color:rgb(67 56 202 / var(--tw-text-opacity, 1))}.text-orange-700{--tw-text-opacity:1;color:rgb(194 65 12 / var(--tw-text-opacity, 1))}.text-purple-600{--tw-text-opacity:1;color:rgb(147 51 234 / var(--tw-text-opacity, 1))}.text-purple-700{--tw-text-opacity:1;color:rgb(126 34 206 / var(--tw-text-opacity, 1))}.text-purple-800{--tw-text-opacity:1;color:rgb(107 33 168 / var(--tw-text-opacity, 1))}.text-red-600{--tw-text-opacity:1;color:rgb(220 38 38 / var(--tw-text-opacity, 1))}.text-red-700{--tw-text-opacity:1;color:rgb(185 28 28 / var(--tw-text-opacity, 1))}.text-tacna-gold{--tw-text-opacity:1;color:rgb(197 155 39 / var(--tw-text-opacity, 1))}.text-tacna-red{--tw-text-opacity:1;color:rgb(142 36 32 / var(--tw-text-opacity, 1))}.text-tacna-sand{--tw-text-opacity:1;color:rgb(212 163 115 / var(--tw-text-opacity, 1))}.text-teal-600{--tw-text-opacity:1;color:rgb(13 148 136 / var(--tw-text-opacity, 1))}.text-teal-700{--tw-text-opacity:1;color:rgb(15 118 110 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.opacity-60{opacity:0.6}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.outline-none{outline:2px solid transparent;outline-offset:2px}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-200{transition-duration:200ms}.hover\:-translate-y-0\.5:hover{--tw-translate-y:-0.125rem;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:scale-110:hover{--tw-scale-x:1.1;--tw-scale-y:1.1;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:bg-amber-100:hover{--tw-bg-opacity:1;background-color:rgb(254 243 199 / var(--tw-bg-opacity, 1))}.hover\:bg-blue-100:hover{--tw-bg-opacity:1;background-color:rgb(219 234 254 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-100:hover{--tw-bg-opacity:1;background-color:rgb(209 250 229 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-700:hover{--tw-bg-opacity:1;background-color:rgb(4 120 87 / var(--tw-bg-opacity, 1))}.hover\:bg-gray-200:hover{--tw-bg-opacity:1;background-color:rgb(229 231 235 / var(--tw-bg-opacity, 1))}.hover\:bg-gray-600:hover{--tw-bg-opacity:1;background-color:rgb(75 85 99 / var(--tw-bg-opacity, 1))}.hover\:bg-green-700:hover{--tw-bg-opacity:1;background-color:rgb(21 128 61 / var(--tw-bg-opacity, 1))}.hover\:bg-indigo-700:hover{--tw-bg-opacity:1;background-color:rgb(67 56 202 / var(--tw-bg-opacity, 1))}.hover\:bg-red-100:hover{--tw-bg-opacity:1;background-color:rgb(254 226 226 / var(--tw-bg-opacity, 1))}.hover\:bg-tacna-gold\/30:hover{background-color:rgb(197 155 39 / 0.3)}.hover\:bg-tacna-vino:hover{--tw-bg-opacity:1;background-color:rgb(110 20 35 / var(--tw-bg-opacity, 1))}.hover\:text-gray-600:hover{--tw-text-opacity:1;color:rgb(75 85 99 / var(--tw-text-opacity, 1))}.hover\:underline:hover{-webkit-text-decoration-line:underline;text-decoration-line:underline}.hover\:opacity-100:hover{opacity:1}.hover\:shadow-md:hover{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-tacna-gold:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(197 155 39 / var(--tw-ring-opacity, 1))}.focus\:ring-tacna-red:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(142 36 32 / var(--tw-ring-opacity, 1))}.group:hover .group-hover\:scale-110{--tw-scale-x:1.1;--tw-scale-y:1.1;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.dark\:inline:is(.dark *){display:inline}.dark\:hidden:is(.dark *){display:none}.dark\:border-amber-900\/50:is(.dark *){border-color:rgb(120 53 15 / 0.5)}.dark\:border-blue-900\/50:is(.dark *){border-color:rgb(30 58 138 / 0.5)}.dark\:border-emerald-900\/50:is(.dark *){border-color:rgb(6 78 59 / 0.5)}.dark\:border-gray-600:is(.dark *){--tw-border-opacity:1;border-color:rgb(75 85 99 / var(--tw-border-opacity, 1))}.dark\:border-gray-700:is(.dark *){--tw-border-opacity:1;border-color:rgb(55 65 81 / var(--tw-border-opacity, 1))}.dark\:border-gray-800:is(.dark *){--tw-border-opacity:1;border-color:rgb(31 41 55 / var(--tw-border-opacity, 1))}.dark\:border-red-900\/50:is(.dark *){border-color:rgb(127 29 29 / 0.5)}.dark\:bg-gray-950:is(.dark *){--tw-bg-opacity:1;background-color:rgb(3 7 18 / var(--tw-bg-opacity, 1))}.dark\:bg-amber-950\/40:is(.dark *){background-color:rgb(69 26 3 / 0.4)}.dark\:bg-amber-950\/50:is(.dark *){background-color:rgb(69 26 3 / 0.5)}.dark\:bg-amber-950\/60:is(.dark *){background-color:rgb(69 26 3 / 0.6)}.dark\:bg-blue-900\/40:is(.dark *){background-color:rgb(30 58 138 / 0.4)}.dark\:bg-blue-950\/40:is(.dark *){background-color:rgb(23 37 84 / 0.4)}.dark\:bg-blue-950\/50:is(.dark *){background-color:rgb(23 37 84 / 0.5)}.dark\:bg-blue-950\/60:is(.dark *){background-color:rgb(23 37 84 / 0.6)}.dark\:bg-emerald-950\/40:is(.dark *){background-color:rgb(2 44 34 / 0.4)}.dark\:bg-emerald-950\/50:is(.dark *){background-color:rgb(2 44 34 / 0.5)}.dark\:bg-emerald-950\/60:is(.dark *){background-color:rgb(2 44 34 / 0.6)}.dark\:bg-gray-800:is(.dark *){--tw-bg-opacity:1;background-color:rgb(31 41 55 / var(--tw-bg-opacity, 1))}.dark\:bg-gray-800\/80:is(.dark *){background-color:rgb(31 41 55 / 0.8)}.dark\:bg-gray-900:is(.dark *){--tw-bg-opacity:1;background-color:rgb(17 24 39 / var(--tw-bg-opacity, 1))}.dark\:bg-gray-900\/80:is(.dark *){background-color:rgb(17 24 39 / 0.8)}.dark\:bg-gray-900\/95:is(.dark *){background-color:rgb(17 24 39 / 0.95)}.dark\:bg-green-900\/40:is(.dark *){background-color:rgb(20 83 45 / 0.4)}.dark\:bg-indigo-950\/60:is(.dark *){background-color:rgb(30 27 75 / 0.6)}.dark\:bg-orange-950\/60:is(.dark *){background-color:rgb(67 20 7 / 0.6)}.dark\:bg-purple-900\/40:is(.dark *){background-color:rgb(88 28 135 / 0.4)}.dark\:bg-purple-950\/50:is(.dark *){background-color:rgb(59 7 100 / 0.5)}.dark\:bg-purple-950\/60:is(.dark *){background-color:rgb(59 7 100 / 0.6)}.dark\:bg-red-950\/40:is(.dark *){background-color:rgb(69 10 10 / 0.4)}.dark\:bg-red-950\/50:is(.dark *){background-color:rgb(69 10 10 / 0.5)}.dark\:bg-red-950\/60:is(.dark *){background-color:rgb(69 10 10 / 0.6)}.dark\:bg-teal-950\/50:is(.dark *){background-color:rgb(4 47 46 / 0.5)}.dark\:bg-teal-950\/60:is(.dark *){background-color:rgb(4 47 46 / 0.6)}.dark\:from-gray-800:is(.dark *){--tw-gradient-from:#1f2937 var(--tw-gradient-from-position);--tw-gradient-to:rgb(31 41 55 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.dark\:to-gray-800\/80:is(.dark *){--tw-gradient-to:rgb(31 41 55 / 0.8) var(--tw-gradient-to-position)}.dark\:text-gray-100:is(.dark *){--tw-text-opacity:1;color:rgb(243 244 246 / var(--tw-text-opacity, 1))}.dark\:text-amber-300:is(.dark *){--tw-text-opacity:1;color:rgb(252 211 77 / var(--tw-text-opacity, 1))}.dark\:text-amber-400:is(.dark *){--tw-text-opacity:1;color:rgb(251 191 36 / var(--tw-text-opacity, 1))}.dark\:text-blue-300:is(.dark *){--tw-text-opacity:1;color:rgb(147 197 253 / var(--tw-text-opacity, 1))}.dark\:text-blue-400:is(.dark *){--tw-text-opacity:1;color:rgb(96 165 250 / var(--tw-text-opacity, 1))}.dark\:text-emerald-300:is(.dark *){--tw-text-opacity:1;color:rgb(110 231 183 / var(--tw-text-opacity, 1))}.dark\:text-emerald-400:is(.dark *){--tw-text-opacity:1;color:rgb(52 211 153 / var(--tw-text-opacity, 1))}.dark\:text-gray-300:is(.dark *){--tw-text-opacity:1;color:rgb(209 213 219 / var(--tw-text-opacity, 1))}.dark\:text-gray-400:is(.dark *){--tw-text-opacity:1;color:rgb(156 163 175 / var(--tw-text-opacity, 1))}.dark\:text-green-400:is(.dark *){--tw-text-opacity:1;color:rgb(74 222 128 / var(--tw-text-opacity, 1))}.dark\:text-indigo-300:is(.dark *){--tw-text-opacity:1;color:rgb(165 180 252 / var(--tw-text-opacity, 1))}.dark\:text-orange-300:is(.dark *){--tw-text-opacity:1;color:rgb(253 186 116 / var(--tw-text-opacity, 1))}.dark\:text-purple-300:is(.dark *){--tw-text-opacity:1;color:rgb(216 180 254 / var(--tw-text-opacity, 1))}.dark\:text-purple-400:is(.dark *){--tw-text-opacity:1;color:rgb(192 132 252 / var(--tw-text-opacity, 1))}.dark\:text-red-300:is(.dark *){--tw-text-opacity:1;color:rgb(252 165 165 / var(--tw-text-opacity, 1))}.dark\:text-red-400:is(.dark *){--tw-text-opacity:1;color:rgb(248 113 113 / var(--tw-text-opacity, 1))}.dark\:text-tacna-gold:is(.dark *){--tw-text-opacity:1;color:rgb(197 155 39 / var(--tw-text-opacity, 1))}.dark\:text-tacna-sand:is(.dark *){--tw-text-opacity:1;color:rgb(212 163 115 / var(--tw-text-opacity, 1))}.dark\:text-teal-300:is(.dark *){--tw-text-opacity:1;color:rgb(94 234 212 / var(--tw-text-opacity, 1))}.dark\:text-teal-400:is(.dark *){--tw-text-opacity:1;color:rgb(45 212 191 / var(--tw-text-opacity, 1))}.dark\:text-white:is(.dark *){--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.dark\:text-gray-200:is(.dark *){--tw-text-opacity:1;color:rgb(229 231 235 / var(--tw-text-opacity, 1))}.dark\:hover\:bg-gray-700:hover:is(.dark *){--tw-bg-opacity:1;background-color:rgb(55 65 81 / var(--tw-bg-opacity, 1))}.dark\:hover\:text-gray-200:hover:is(.dark *){--tw-text-opacity:1;color:rgb(229 231 235 / var(--tw-text-opacity, 1))}@media (min-width: 640px){.sm\:w-64{width:16rem}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.sm\:flex-row{flex-direction:row}.sm\:items-end{align-items:flex-end}.sm\:items-center{align-items:center}.sm\:gap-4{gap:1rem}.sm\:p-6{padding:1.5rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:text-4xl{font-size:2.25rem;line-height:2.5rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}}@media (min-width: 768px){.md\:col-span-2{grid-column:span 2 / span 2}.md\:flex{display:flex}.md\:hidden{display:none}.md\:min-h-\[420px\]{min-height:420px}.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.md\:p-10{padding:2.5rem}.md\:pb-12{padding-bottom:3rem}.md\:text-5xl{font-size:3rem;line-height:1}}@media (min-width: 1024px){.lg\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.lg\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.lg\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.lg\:grid-cols-6{grid-template-columns:repeat(6, minmax(0, 1fr))}.lg\:px-8{padding-left:2rem;padding-right:2rem}}</style></head>
+<body class="bg-tacna-bg text-gray-800 dark:bg-gray-950 dark:text-gray-100 transition-colors duration-200 pb-24 md:pb-12">
+
+  <!-- ========================================== -->
+  <!-- PANEL SUPERIOR DE EDICIÓN (OCULTO POR DEF) -->
+  <!-- ========================================== -->
+  <div id="adminEditorBar" class="fixed top-0 left-0 right-0 z-[100] bg-gray-900 text-white border-b-2 border-tacna-gold shadow-xl px-4 py-2.5 flex flex-wrap items-center justify-between gap-3 hidden">
+    <div class="flex items-center gap-2.5">
+      <span class="w-8 h-8 rounded-lg bg-tacna-gold text-gray-900 flex items-center justify-center font-bold text-sm">
+        <i class="fa-solid fa-pen-to-square"></i>
+      </span>
+      <div>
+        <div class="text-xs sm:text-sm font-bold leading-none text-tacna-gold">Modo Editor Activo</div>
+        <div id="editorStatusText" class="text-[11px] text-gray-300 mt-0.5">Cambios guardados en borrador (9:35:55 a.m.)</div>
+      </div>
+    </div>
+
+    <div class="flex flex-wrap items-center gap-2">
+      <button type="button" onclick="addCardToCurrentTab()" class="px-3 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold flex items-center gap-1.5 transition-colors">
+        <i class="fa-solid fa-plus"></i> Agregar cuadro aquí
+      </button>
+      <button type="button" onclick="saveAndExportHTML()" class="px-3.5 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold flex items-center gap-1.5 shadow-md transition-colors">
+        <i class="fa-solid fa-download"></i> Guardar y Exportar HTML
+      </button>
+      <button type="button" onclick="exitEditorMode()" class="px-3 py-1.5 rounded-lg bg-gray-700 hover:bg-gray-600 text-white text-xs font-bold flex items-center gap-1.5 transition-colors">
+        <i class="fa-solid fa-xmark"></i> Salir
+      </button>
+    </div>
+  </div>
+
+  <!-- ========================================== -->
+  <!-- MODAL DE CONTRASEÑA PARA MODO EDITOR       -->
+  <!-- ========================================== -->
+  <div id="adminLoginModal" class="fixed inset-0 z-[110] bg-black/60 backdrop-blur-sm flex items-center justify-center p-4 hidden">
+    <div class="bg-white dark:bg-gray-900 rounded-3xl p-6 w-full max-w-sm shadow-2xl border border-gray-200 dark:border-gray-700">
+      <div class="flex items-center justify-between mb-4">
+        <h3 class="text-lg font-extrabold flex items-center gap-2 text-tacna-red dark:text-tacna-sand">
+          <span>👁️</span> Acceso Administrador
+        </h3>
+        <button type="button" onclick="closeAdminModal()" class="text-gray-400 hover:text-gray-600 dark:hover:text-gray-200">
+          <i class="fa-solid fa-xmark text-lg"></i>
+        </button>
+      </div>
+      <p class="text-xs text-gray-500 dark:text-gray-400 mb-4">
+        Ingresa la contraseña para activar el modo edición, agregar o modificar cuadros y exportar el archivo HTML actualizado.
+      </p>
+      <form onsubmit="verifyAdminPassword(event)" class="space-y-3">
+        <div>
+          <input type="password" id="adminPasswordInput" placeholder="Contraseña..." class="w-full px-4 py-2.5 rounded-xl bg-gray-50 dark:bg-gray-800 border border-gray-300 dark:border-gray-600 text-sm focus:ring-2 focus:ring-tacna-gold outline-none">
+          <p id="adminPasswordError" class="hidden text-xs text-red-600 dark:text-red-400 mt-1.5 font-semibold">
+            Contraseña incorrecta. Inténtalo nuevamente.
+          </p>
+        </div>
+        <button type="submit" class="w-full py-2.5 rounded-xl bg-tacna-red hover:bg-tacna-vino text-white text-sm font-bold transition-colors">
+          Ingresar al Editor
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ========================================== -->
+  <!-- HEADER SUPERIOR (ESCRITORIO Y MÓVIL)       -->
+  <!-- ========================================== -->
+  <header class="sticky top-0 z-40 bg-white/95 dark:bg-gray-900/95 backdrop-blur-md border-b border-gray-200 dark:border-gray-800 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <!-- Logo -->
+      <button onclick="switchTab('inicio')" class="flex items-center gap-2.5 text-left focus:outline-none">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-tacna-red to-tacna-vino flex items-center justify-center text-white shadow-md">
+          <i class="fa-solid fa-compass text-lg"></i>
+        </div>
+        <div>
+          <span class="block text-lg font-extrabold tracking-tight text-tacna-red dark:text-tacna-sand leading-none">Tacna Go</span>
+          <span class="block text-[11px] font-medium text-gray-500 dark:text-gray-400">Guía del Turista</span>
+        </div>
+      </button>
+
+      <!-- Navegación Escritorio (Desktop Tabs) -->
+      <nav class="hidden md:flex items-center gap-1 bg-gray-100 dark:bg-gray-800 p-1 rounded-2xl">
+        <button onclick="switchTab('inicio')" data-tab="inicio" class="desktop-nav-item px-3.5 py-2 rounded-xl text-sm font-medium transition-all flex items-center gap-1.5 active">
+          <i class="fa-solid fa-house text-xs"></i> Inicio
+        </button>
+        <button onclick="switchTab('rutas')" data-tab="rutas" class="desktop-nav-item px-3.5 py-2 rounded-xl text-sm font-medium text-gray-600 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-700 transition-all flex items-center gap-1.5">
+          <i class="fa-solid fa-route text-xs"></i> Rutas y Taxi
+        </button>
+        <button onclick="switchTab('compras')" data-tab="compras" class="desktop-nav-item px-3.5 py-2 rounded-xl text-sm font-medium text-gray-600 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-700 transition-all flex items-center gap-1.5">
+          <i class="fa-solid fa-bag-shopping text-xs"></i> Compras
+        </button>
+        <button onclick="switchTab('turismo')" data-tab="turismo" class="desktop-nav-item px-3.5 py-2 rounded-xl text-sm font-medium text-gray-600 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-700 transition-all flex items-center gap-1.5">
+          <i class="fa-solid fa-camera text-xs"></i> Turismo
+        </button>
+        <button onclick="switchTab('gastronomia')" data-tab="gastronomia" class="desktop-nav-item px-3.5 py-2 rounded-xl text-sm font-medium text-gray-600 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-700 transition-all flex items-center gap-1.5">
+          <i class="fa-solid fa-utensils text-xs"></i> Comer y Dormir
+        </button>
+        <button onclick="switchTab('salud')" data-tab="salud" class="desktop-nav-item px-3.5 py-2 rounded-xl text-sm font-medium text-gray-600 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-700 transition-all flex items-center gap-1.5">
+          <i class="fa-solid fa-heart-pulse text-xs"></i> Salud
+        </button>
+        <button onclick="switchTab('utilidades')" data-tab="utilidades" class="desktop-nav-item px-3.5 py-2 rounded-xl text-sm font-medium text-gray-600 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-700 transition-all flex items-center gap-1.5">
+          <i class="fa-solid fa-kit-medical text-xs"></i> Utilidades
+        </button>
+      </nav>
+
+      <!-- Botón Modo Oscuro / Claro -->
+      <div class="flex items-center gap-2">
+        <button id="themeToggle" onclick="toggleTheme()" aria-label="Cambiar modo oscuro o claro" class="w-10 h-10 rounded-xl bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-tacna-gold flex items-center justify-center hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors">
+          <i class="fa-solid fa-moon dark:hidden"></i>
+          <i class="fa-solid fa-sun hidden dark:inline"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- CONTENEDOR PRINCIPAL -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6">
+
+    <!-- ========================================== -->
+    <!-- PESTAÑA 1: INICIO                          -->
+    <!-- ========================================== -->
+    <section id="tab-inicio" class="tab-content space-y-8 active">
+      <!-- Hero Banner -->
+      <div class="relative rounded-3xl overflow-hidden shadow-xl min-h-[340px] md:min-h-[420px] flex items-end">
+        <img src="https://images.unsplash.com/photo-1589394815804-964ed0be2eb5?auto=format&amp;fit=crop&amp;w=1400&amp;q=80" onerror="this.src='https://placehold.co/1400x600/8E2420/FFFFFF?text=Bienvenidos+a+Tacna'" alt="Paseo Cívico y Arco Parabólico de Tacna" class="absolute inset-0 w-full h-full object-cover">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent"></div>
+        <div class="relative z-10 p-6 md:p-10 w-full max-w-3xl text-white">
+          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-tacna-gold/90 text-gray-900 text-xs font-bold uppercase tracking-wider mb-3">
+            <i class="fa-solid fa-sun"></i> La Ciudad Heroica te espera
+          </span>
+          <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold leading-tight mb-3">
+            Todo lo que necesitas para recorrer <span class="text-tacna-sand">Tacna</span>
+          </h1>
+          <p class="text-sm sm:text-base text-gray-200 mb-6">
+            Rutas de combis, radio taxis por WhatsApp, mercadillos famosos, lugares turísticos, gastronomía y conversor de moneda en un solo lugar.
+          </p>
+          <!-- Barra de Búsqueda Rápida -->
+          <div class="relative max-w-xl">
+            <i class="fa-solid fa-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-gray-400"></i>
+            <input type="text" id="globalSearchInput" oninput="handleGlobalSearch(this.value)" placeholder="¿Qué buscas? Ej: Bolognesi, taxi, óptica, dental, picante..." class="w-full pl-11 pr-4 py-3.5 rounded-2xl bg-white dark:bg-gray-900 text-gray-800 dark:text-white shadow-lg focus:outline-none focus:ring-2 focus:ring-tacna-gold text-sm sm:text-base">
+          </div>
+          <!-- Resultados rápidos de búsqueda -->
+          <div id="globalSearchResults" class="hidden mt-2 bg-white dark:bg-gray-900 text-gray-800 dark:text-gray-100 rounded-2xl shadow-xl p-3 max-w-xl space-y-2 border border-gray-200 dark:border-gray-700"></div>
+        </div>
+      </div>
+
+      <!-- Accesos Rápidos -->
+      <div>
+        <h2 class="text-lg sm:text-xl font-bold mb-4 flex items-center gap-2">
+          <i class="fa-solid fa-bolt text-tacna-gold"></i> Accesos Rápidos
+        </h2>
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 sm:gap-4">
+          <button onclick="switchTab('rutas')" class="bg-white dark:bg-gray-900 p-4 rounded-2xl shadow-sm border border-gray-100 dark:border-gray-800 hover:shadow-md hover:-translate-y-0.5 transition-all text-left group">
+            <div class="w-11 h-11 rounded-xl bg-red-50 dark:bg-red-950/50 text-tacna-red dark:text-red-400 flex items-center justify-center text-xl mb-3 group-hover:scale-110 transition-transform">
+              <i class="fa-solid fa-bus"></i>
+            </div>
+            <h3 class="font-bold text-sm">Cómo llegar</h3>
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">Rutas y combis</p>
+          </button>
+          <button onclick="switchTab('rutas'); setTimeout(()=&gt;document.getElementById('seccion-taxis').scrollIntoView({behavior:'smooth'}), 150);" class="bg-white dark:bg-gray-900 p-4 rounded-2xl shadow-sm border border-gray-100 dark:border-gray-800 hover:shadow-md hover:-translate-y-0.5 transition-all text-left group">
+            <div class="w-11 h-11 rounded-xl bg-amber-50 dark:bg-amber-950/50 text-amber-600 dark:text-amber-400 flex items-center justify-center text-xl mb-3 group-hover:scale-110 transition-transform">
+              <i class="fa-solid fa-taxi"></i>
+            </div>
+            <h3 class="font-bold text-sm">Radio Taxi</h3>
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">WhatsApp directo</p>
+          </button>
+          <button onclick="switchTab('compras')" class="bg-white dark:bg-gray-900 p-4 rounded-2xl shadow-sm border border-gray-100 dark:border-gray-800 hover:shadow-md hover:-translate-y-0.5 transition-all text-left group">
+            <div class="w-11 h-11 rounded-xl bg-purple-50 dark:bg-purple-950/50 text-purple-600 dark:text-purple-400 flex items-center justify-center text-xl mb-3 group-hover:scale-110 transition-transform">
+              <i class="fa-solid fa-bag-shopping"></i>
+            </div>
+            <h3 class="font-bold text-sm">Mercadillos</h3>
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">Bolognesi, 28 Julio</p>
+          </button>
+          <button onclick="switchTab('gastronomia')" class="bg-white dark:bg-gray-900 p-4 rounded-2xl shadow-sm border border-gray-100 dark:border-gray-800 hover:shadow-md hover:-translate-y-0.5 transition-all text-left group">
+            <div class="w-11 h-11 rounded-xl bg-emerald-50 dark:bg-emerald-950/50 text-emerald-600 dark:text-emerald-400 flex items-center justify-center text-xl mb-3 group-hover:scale-110 transition-transform">
+              <i class="fa-solid fa-utensils"></i>
+            </div>
+            <h3 class="font-bold text-sm">Comida y Hotel</h3>
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">Platos típicos</p>
+          </button>
+          <button onclick="switchTab('salud')" class="bg-white dark:bg-gray-900 p-4 rounded-2xl shadow-sm border border-gray-100 dark:border-gray-800 hover:shadow-md hover:-translate-y-0.5 transition-all text-left group">
+            <div class="w-11 h-11 rounded-xl bg-teal-50 dark:bg-teal-950/50 text-teal-600 dark:text-teal-400 flex items-center justify-center text-xl mb-3 group-hover:scale-110 transition-transform">
+              <i class="fa-solid fa-heart-pulse"></i>
+            </div>
+            <h3 class="font-bold text-sm">Salud y Servicios</h3>
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">Óptica, dental y más</p>
+          </button>
+          <button onclick="switchTab('utilidades')" class="bg-white dark:bg-gray-900 p-4 rounded-2xl shadow-sm border border-gray-100 dark:border-gray-800 hover:shadow-md hover:-translate-y-0.5 transition-all text-left group">
+            <div class="w-11 h-11 rounded-xl bg-blue-50 dark:bg-blue-950/50 text-blue-600 dark:text-blue-400 flex items-center justify-center text-xl mb-3 group-hover:scale-110 transition-transform">
+              <i class="fa-solid fa-coins"></i>
+            </div>
+            <h3 class="font-bold text-sm">Cambio y SOS</h3>
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">Soles / Pesos / USD</p>
+          </button>
+        </div>
+      </div>
+
+      <!-- Tips Rápidos para Turistas -->
+      <div class="bg-white dark:bg-gray-900 rounded-3xl p-6 shadow-sm border border-gray-100 dark:border-gray-800">
+        <div class="flex items-center justify-between mb-5">
+          <h2 class="text-lg sm:text-xl font-bold flex items-center gap-2">
+            <i class="fa-solid fa-lightbulb text-tacna-gold"></i> Tips rápidos para turistas
+          </h2>
+          <button type="button" onclick="addCardToGrid('grid-inicio-tips', 'tip')" class="editor-add-bar px-3 py-1 rounded-lg bg-tacna-gold/20 text-tacna-red dark:text-tacna-gold text-xs font-bold items-center gap-1 hover:bg-tacna-gold/30">
+            <i class="fa-solid fa-plus"></i> Añadir tip
+          </button>
+        </div>
+        <div id="grid-inicio-tips" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="editable-card-wrapper p-4 rounded-2xl bg-orange-50/70 dark:bg-gray-800/80 border border-orange-100 dark:border-gray-700">
+            <button type="button" onclick="this.parentElement.remove(); saveDraft();" class="editor-delete-btn" title="Eliminar cuadro"><i class="fa-solid fa-trash"></i></button>
+            <div class="flex items-center gap-2 font-bold text-tacna-red dark:text-tacna-sand mb-1.5">
+              <i class="fa-solid fa-cloud-sun"></i> Clima desértico
+            </div>
+            <p class="text-xs sm:text-sm text-gray-600 dark:text-gray-300">Soleado casi todo el año (18°C - 26°C). Lleva bloqueador solar y un abrigo ligero para la noche.</p>
+          </div>
+          <div class="editable-card-wrapper p-4 rounded-2xl bg-amber-50/70 dark:bg-gray-800/80 border border-amber-100 dark:border-gray-700">
+            <button type="button" onclick="this.parentElement.remove(); saveDraft();" class="editor-delete-btn" title="Eliminar cuadro"><i class="fa-solid fa-trash"></i></button>
+            <div class="flex items-center gap-2 font-bold text-tacna-red dark:text-tacna-sand mb-1.5">
+              <i class="fa-solid fa-money-bill-wave"></i> Moneda y Pago
+            </div>
+            <p class="text-xs sm:text-sm text-gray-600 dark:text-gray-300">La moneda es el Sol (S/). En el centro y mercadillos aceptan Yape/Plin, efectivo y muchas tiendas reciben Pesos Chilenos.</p>
+          </div>
+          <div class="editable-card-wrapper p-4 rounded-2xl bg-blue-50/70 dark:bg-gray-800/80 border border-blue-100 dark:border-gray-700">
+            <button type="button" onclick="this.parentElement.remove(); saveDraft();" class="editor-delete-btn" title="Eliminar cuadro"><i class="fa-solid fa-trash"></i></button>
+            <div class="flex items-center gap-2 font-bold text-tacna-red dark:text-tacna-sand mb-1.5">
+              <i class="fa-solid fa-passport"></i> Frontera con Arica
+            </div>
+            <p class="text-xs sm:text-sm text-gray-600 dark:text-gray-300">A solo 55 min en bus o colectivo desde el Terminal Internacional. Lleva tu DNI o pasaporte vigente.</p>
+          </div>
+          <div class="editable-card-wrapper p-4 rounded-2xl bg-emerald-50/70 dark:bg-gray-800/80 border border-emerald-100 dark:border-gray-700">
+            <button type="button" onclick="this.parentElement.remove(); saveDraft();" class="editor-delete-btn" title="Eliminar cuadro"><i class="fa-solid fa-trash"></i></button>
+            <div class="flex items-center gap-2 font-bold text-tacna-red dark:text-tacna-sand mb-1.5">
+              <i class="fa-solid fa-clock"></i> Tipo de cambio ref.
+            </div>
+            <p class="text-xs sm:text-sm text-gray-600 dark:text-gray-300"><strong>1 USD ≈ S/ 3.75</strong><br><strong>1,000 CLP ≈ S/ 3.90</strong><br>Cambia en la Av. San Martín o Av. Bolognesi.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- PESTAÑA 2: RUTAS Y TRANSPORTE              -->
+    <!-- ========================================== -->
+    <section id="tab-rutas" class="tab-content space-y-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+        <div>
+          <h1 class="text-2xl sm:text-3xl font-extrabold text-tacna-red dark:text-tacna-sand">Rutas y Transporte</h1>
+          <p class="text-sm text-gray-600 dark:text-gray-400">Encuentra qué combi o bus tomar y pide un radio taxi seguro.</p>
+        </div>
+      </div>
+
+      <!-- Selector Interactivo de Rutas -->
+      <div class="bg-white dark:bg-gray-900 rounded-3xl p-5 sm:p-6 shadow-sm border border-gray-100 dark:border-gray-800">
+        <h2 class="text-lg font-bold mb-4 flex items-center gap-2">
+          <i class="fa-solid fa-route text-tacna-red dark:text-tacna-gold"></i> Buscador de Rutas en Tacna
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5">
+          <div>
+            <label class="block text-xs font-semibold uppercase tracking-wide text-gray-500 dark:text-gray-400 mb-1.5">Punto de Origen</label>
+            <select id="routeOrigin" onchange="filterRoute()" class="w-full p-3 rounded-xl bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 text-sm focus:ring-2 focus:ring-tacna-red outline-none">
+              <option value="Centro">Centro / Paseo Cívico</option>
+              <option value="Terminal">Terminal Terrestre</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold uppercase tracking-wide text-gray-500 dark:text-gray-400 mb-1.5">Destino Clave</label>
+            <select id="routeDestination" onchange="filterRoute()" class="w-full p-3 rounded-xl bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 text-sm focus:ring-2 focus:ring-tacna-red outline-none">
+              <option value="bolognesi">Mercadillo Bolognesi</option>
+              <option value="28julio">Feria 28 de Julio</option>
+              <option value="tupac">C.C. Túpac Amaru</option>
+              <option value="gamarra">Mercadillo Gamarra / Albarracín</option>
+              <option value="terminal">Terminal Terrestre</option>
+              <option value="alto">Complejo Alto de la Alianza</option>
+              <option value="calientes">Baños Termales de Calientes</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Resultado de la Ruta -->
+        <div id="routeResult" class="rounded-2xl bg-gradient-to-br from-red-50 to-amber-50 dark:from-gray-800 dark:to-gray-800/80 border border-red-100 dark:border-gray-700 p-5">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-3">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-tacna-red dark:text-tacna-gold">Ruta sugerida</span>
+            <h3 class="text-xl font-extrabold">Centro → Mercadillo Bolognesi</h3>
+          </div>
+          <div class="flex flex-wrap gap-1.5">
+            <span class="px-3 py-1 rounded-full bg-tacna-red text-white text-xs font-bold">Ruta A</span><span class="px-3 py-1 rounded-full bg-tacna-red text-white text-xs font-bold">Ruta B</span><span class="px-3 py-1 rounded-full bg-tacna-red text-white text-xs font-bold">Ruta 202</span>
+          </div>
+        </div>
+        <p class="text-sm text-gray-700 dark:text-gray-200 mb-4 leading-relaxed">Toma la combi en Av. Bolognesi o Av. San Martín. Baja directamente frente al óvalo y corredor de Av. Coronel Mendoza.</p>
+        <div class="flex flex-wrap items-center gap-4 text-xs sm:text-sm font-semibold">
+          <span class="flex items-center gap-1.5 text-gray-700 dark:text-gray-200"><i class="fa-regular fa-clock text-tacna-gold"></i> Tiempo: <strong>10 - 15 min</strong></span>
+          <span class="flex items-center gap-1.5 text-gray-700 dark:text-gray-200"><i class="fa-solid fa-ticket text-tacna-gold"></i> Pasaje aprox.: <strong>S/ 1.20</strong></span>
+        </div>
+      </div>
+      </div>
+
+      <!-- Directorio de Radio Taxis -->
+      <div id="seccion-taxis" class="space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <h2 class="text-xl font-bold flex items-center gap-2">
+            <i class="fa-solid fa-taxi text-tacna-gold"></i> Directorio de Radio Taxis Seguros
+          </h2>
+          <div class="flex items-center gap-2">
+            <button type="button" onclick="addCardToGrid('grid-taxis', 'taxi')" class="editor-add-bar px-3 py-1.5 rounded-lg bg-tacna-gold/20 text-tacna-red dark:text-tacna-gold text-xs font-bold items-center gap-1 hover:bg-tacna-gold/30">
+              <i class="fa-solid fa-plus"></i> Añadir taxi
+            </button>
+            <input type="text" oninput="filterCards('taxi-card', this.value)" placeholder="Buscar empresa de taxi..." class="w-full sm:w-64 px-4 py-2 rounded-xl bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-700 text-sm focus:outline-none focus:ring-2 focus:ring-tacna-gold">
+          </div>
+        </div>
+
+        <div id="grid-taxis" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+          <!-- Taxi 1 -->
+          <div class="taxi-card editable-card-wrapper bg-white dark:bg-gray-900 rounded-2xl p-5 shadow-sm border border-gray-100 dark:border-gray-800 flex flex-col justify-between">
+            <button type="button" onclick="this.parentElement.remove(); saveDraft();" class="editor-delete-btn" title="Eliminar cuadro"><i class="fa-solid fa-trash"></i></button>
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="px-2.5 py-1 rounded-full bg-green-100 dark:bg-green-900/40 text-green-700 dark:text-green-400 text-[11px] font-bold">24 Horas</span>
+                <span class="text-amber-500 text-xs font-bold"><i class="fa-solid fa-star"></i> 4.8</span>
+              </div>
+              <h3 class="font-bold text-lg mb-1">Radio Taxi 300</h3>
+              <p class="text-xs text-gray-500 dark:text-gray-400 mb-3">Flota moderna con GPS y conductores identificados.</p>
+              <div class="space-y-1.5 text-xs bg-gray-50 dark:bg-gray-800 p-3 rounded-xl mb-4">
+                <div class="flex justify-between"><span>Centro → Mercadillos</span><strong class="text-tacna-red dark:text-tacna-sand">S/ 7.00</strong></div>
+                <div class="flex justify-between"><span>Centro → Terminal</span><strong class="text-tacna-red dark:text-tacna-sand">S/ 8.00</strong></div>
+                <div class="flex justify-between"><span>Centro → Frontera</span><strong class="text-tacna-red dark:text-tacna-sand">S/ 45.00</strong></div>
+              </div>
+            </div>
+            <a href="https://wa.me/51999999999?text=Hola%20Radio%20Taxi%20Tacna,%20te%20escribo%20desde%20Tacna%20Go.%20Deseo%20solicitar%20un%20m%C3%B3vil." target="_blank" rel="noopener" class="w-full py-2.5 rounded-xl bg-green-600 hover:bg-green-700 text-white text-sm font-semibold flex items-center justify-center gap-2 transition-colors">
+              <i class="fa-brands fa-whatsapp text-lg"></i> Pedir por WhatsApp
+            </a>
+          </div>
+
+          <!-- Taxi 2 -->
+          <div class="taxi-card editable-card-wrapper bg-white dark:bg-gray-900 rounded-2xl p-5 shadow-sm border border-gray-100 dark:border-gray-800 flex flex-col justify-between">
+            <button type="button" onclick="this.parentElement.remove(); saveDraft();" class="editor-delete-btn" title="Eliminar cuadro"><i class="fa-solid fa-trash"></i></button>
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="px-2.5 py-1 rounded-full bg-green-100 dark:bg-green-900/40 text-green-700 dark:text-green-400 text-[11px] font-bold">24/7</span>
+                <span class="text-amber-500 text-xs font-bold"><i class="fa-solid fa-star"></i> 4.9</span>
+              </div>
+              <h3 class="font-bold text-lg mb-1">Taxi Seguro 24/7</h3>
+              <p class="text-xs text-gray-500 dark:text-gray-400 mb-3">Especialistas en traslados a hoteles y aeropuerto.</p>
+              <div class="space-y-1.5 text-xs bg-gray-50 dark:bg-gray-800 p-3 rounded-xl mb-4">
+                <div class="flex justify-between"><span>Centro → Mercadillos</span><strong class="text-tacna-red dark:text-tacna-sand">S/ 8.00</strong></div>
+                <div class="flex justify-between"><span>Centro → Terminal</span><strong class="text-tacna-red dark:text-tacna-sand">S/ 8.00</strong></div>
+                <div class="flex justify-between"><span>Centro → Aeropuerto</span><strong class="text-tacna-red dark:text-tacna-sand">S/ 15.00</strong></div>
+              </div>
+            </div>
+            <a href="https://wa.me/51999999999?text=Hola%20Taxi%20Seguro%2024/7,%20te%20escribo%20desde%20Tacna%20Go.%20Quiero%20consultar%20una%20tarifa." target="_blank" rel="noopener" class="w-full py-2.5 rounded-xl bg-green-600 hover:bg-green-700 text-white text-sm font-semibold flex items-center justify-center gap-2 transition-colors">
+              <i class="fa-brands fa-whatsapp text-lg"></i> Pedir por WhatsApp
+            </a>
+          </div>
+
+          <!-- Taxi 3 -->
+          <div class="taxi-card editable-card-wrapper bg-white dark:bg-gray-900 rounded-2xl p-5 shadow-sm border border-gray-100 dark:border-gray-800 flex flex-col justify-between">
+            <button type="button" onclick="this.parentElement.remove(); saveDraft();" class="editor-delete-btn" title="Eliminar cuadro"><i class="fa-solid fa-trash"></i></button>
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="px-2.5 py-1 rounded-full bg-blue-100 dark:bg-blue-900/40 text-blue-700 dark:text-blue-400 text-[11px] font-bold">Acepta Yape</span>
+                <span class="text-amber-500 text-xs font-bold"><i class="fa-solid fa-star"></i> 4.6</span>
+              </div>
+              <h3 class="font-bold text-lg mb-1">Taxi Altiplano</h3>
+              <p class="text-xs text-gray-500 dark:text-gray-400 mb-3">Unidades amplias ideales para compras en feria.</p>
+              <div class="space-y-1.5 text-xs bg-gray-50 dark:bg-gray-800 p-3 rounded-xl mb-4">
+                <div class="flex justify-between"><span>Centro → Mercadillos</span><strong class="text-tacna-red dark:text-tacna-sand">S/ 6.00</strong></div>
+                <div class="flex justify-between"><span>Centro → Terminal</span><strong class="text-tacna-red dark:text-tacna-sand">S/ 7.00</strong></div>
+                <div class="flex justify-between"><span>Centro → Calientes</span><strong class="text-tacna-red dark:text-tacna-sand">S/ 35.00</strong></div>
+              </div>
+            </div>
+            <a href="https://wa.me/51999999999?text=Hola%20Taxi%20Altiplano,%20te%20escribo%20desde%20Tacna%20Go.%20Necesito%20un%20taxi%20amplio." target="_blank" rel="noopener" class="w-full py-2.5 rounded-xl bg-green-600 hover:bg-green-700 text-white text-sm font-semibold flex items-center justify-center gap-2 transition-colors">
+              <i class="fa-brands fa-whatsapp text-lg"></i> Pedir por WhatsApp
+            </a>
+          </div>
+
+          <!-- Taxi 4 -->
+          <div class="taxi-card editable-card-wrapper bg-white dark:bg-gray-900 rounded-2xl p-5 shadow-sm border border-gray-100 dark:border-gray-800 flex flex-col justify-between">
+            <button type="button" onclick="this.parentElement.remove(); saveDraft();" class="editor-delete-btn" title="Eliminar cuadro"><i class="fa-solid fa-trash"></i></button>
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="px-2.5 py-1 rounded-full bg-purple-100 dark:bg-purple-900/40 text-purple-700 dark:text-purple-400 text-[11px] font-bold">Ejecutivo</span>
+                <span class="text-amber-500 text-xs font-bold"><i class="fa-solid fa-star"></i> 4.7</span>
+              </div>
+              <h3 class="font-bold text-lg mb-1">Radio Taxi 300</h3>
+              <p class="text-xs text-gray-500 dark:text-gray-400 mb-3">Clásico de Tacna con atención rápida y tarifas fijas.</p>
+              <div class="space-y-1.5 text-xs bg-gray-50 dark:bg-gray-800 p-3 rounded-xl mb-4">
+                <div class="flex justify-between"><span>Centro → Mercadillos</span><strong class="text-tacna-red dark:text-tacna-sand">S/ 7.00</strong></div>
+                <div class="flex justify-between"><span>Centro → Terminal</span><strong class="text-tacna-red dark:text-tacna-sand">S/ 8.00</strong></div>
+                <div class="flex justify-between"><span>Centro → Frontera</span><strong class="text-tacna-red dark:text-tacna-sand">S/ 42.00</strong></div>
+              </div>
+            </div>
+            <a href="https://wa.me/51999999999?text=Hola%20Radio%20Taxi%20300,%20te%20escribo%20desde%20Tacna%20Go.%20Quiero%20pedir%20un%20taxi." target="_blank" rel="noopener" class="w-full py-2.5 rounded-xl bg-green-600 hover:bg-green-700 text-white text-sm font-semibold flex items-center justify-center gap-2 transition-colors">
+              <i class="fa-brands fa-whatsapp text-lg"></i> Pedir por WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- PESTAÑA 3: COMPRAS Y MERCADILLOS           -->
+    <!-- ========================================== -->
+    <section id="tab-compras" class="tab-content space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+        <div>
+          <h1 class="text-2xl sm:text-3xl font-extrabold text-tacna-red dark:text-tacna-sand">Compras y Mercadillos</h1>
+          <p class="text-sm text-gray-600 dark:text-gray-400">Las zonas comerciales más famosas para turistas, qué comprar y cómo llegar.</p>
+        </div>
+        <button type="button" onclick="addCardToGrid('grid-compras', 'compras')" class="editor-add-bar px-3 py-1.5 rounded-lg bg-tacna-gold/20 text-tacna-red dark:text-tacna-gold text-xs font-bold items-center gap-1 hover:bg-tacna-gold/30 self-start">
+          <i class="fa-solid fa-plus"></i> Añadir tienda / mercadillo
+        </button>
+      </div>
+
+      <div id="grid-compras" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Bolognesi -->
+        <article class="editable-card-wrapper bg-white dark:bg-gray-900 rounded-3xl overflow-hidden shadow-sm border border-gray-100 dark:border-gray-800 flex flex-col">
+          <button type="button" onclick="this.parentElement.remove(); saveDraft();" class="editor-delete-btn" title="Eliminar cuadro"><i class="fa-solid fa-trash"></i></button>
+          <img src="https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Mercadillo Bolognesi" class="h-44 w-full object-cover" onerror="this.src='https://placehold.co/800x400/8E2420/FFFFFF?text=Mercadillo+Bolognesi'">
+          <div class="p-5 flex-1 flex flex-col">
+            <div class="flex items-center justify-between mb-2">
+              <span class="px-2.5 py-0.5 rounded-full bg-red-100 dark:bg-red-950/60 text-tacna-red dark:text-red-300 text-xs font-bold">Más visitado</span>
+              <span class="text-xs text-gray-500"><i class="fa-regular fa-clock"></i> 9:00 - 20:30</span>
+            </div>
+            <h3 class="text-lg font-bold mb-1">Mercadillo Bolognesi</h3>
+            <p class="text-xs text-gray-600 dark:text-gray-300 mb-3">El centro comercial más emblemático de Tacna. Ideal para comprar <strong>zapatillas, perfumes, ropa de marca, relojes y licores</strong>.</p>
+            <div class="mt-auto pt-3 border-t border-gray-100 dark:border-gray-800 flex items-center justify-between text-xs">
+              <span class="text-gray-500 dark:text-gray-400"><i class="fa-solid fa-bus text-tacna-red"></i> Rutas: A, B, 202</span>
+              <button onclick="goToRoute('bolognesi')" class="font-bold text-tacna-red dark:text-tacna-gold hover:underline">Ver ruta →</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Túpac Amaru -->
+        <article class="editable-card-wrapper bg-white dark:bg-gray-900 rounded-3xl overflow-hidden shadow-sm border border-gray-100 dark:border-gray-800 flex flex-col">
+          <button type="button" onclick="this.parentElement.remove(); saveDraft();" class="editor-delete-btn" title="Eliminar cuadro"><i class="fa-solid fa-trash"></i></button>
+          <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="C.C. Túpac Amaru" class="h-44 w-full object-cover" onerror="this.src='https://placehold.co/800x400/6E1423/FFFFFF?text=Tupac+Amaru'">
+          <div class="p-5 flex-1 flex flex-col">
+            <div class="flex items-center justify-between mb-2">
+              <span class="px-2.5 py-0.5 rounded-full bg-amber-100 dark:bg-amber-950/60 text-amber-800 dark:text-amber-300 text-xs font-bold">Tecnología</span>
+              <span class="text-xs text-gray-500"><i class="fa-regular fa-clock"></i> 9:30 - 20:00</span>
+            </div>
+            <h3 class="text-lg font-bold mb-1">C.C. Túpac Amaru</h3>
+            <p class="text-xs text-gray-600 dark:text-gray-300 mb-3">Excelente para adquirir <strong>lentes de sol, electrónica, maquillaje, perfumes originales y joyería</strong> a precios competitivos.</p>
+            <div class="mt-auto pt-3 border-t border-gray-100 dark:border-gray-800 flex items-center justify-between text-xs">
+              <span class="text-gray-500 dark:text-gray-400"><i class="fa-solid fa-bus text-tacna-red"></i> Rutas: B, 10B</span>
+              <button onclick="goToRoute('tupac')" class="font-bold text-tacna-red dark:text-tacna-gold hover:underline">Ver ruta →</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Feria 28 de Julio -->
+        <article class="editable-card-wrapper bg-white dark:bg-gray-900 rounded-3xl overflow-hidden shadow-sm border border-gray-100 dark:border-gray-800 flex flex-col">
+          <button type="button" onclick="this.parentElement.remove(); saveDraft();" class="editor-delete-btn" title="Eliminar cuadro"><i class="fa-solid fa-trash"></i></button>
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Feria 28 de Julio" class="h-44 w-full object-cover" onerror="this.src='https://placehold.co/800x400/C59B27/FFFFFF?text=Feria+28+de+Julio'">
+          <div class="p-5 flex-1 flex flex-col">
+            <div class="flex items-center justify-between mb-2">
+              <span class="px-2.5 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-950/60 text-emerald-800 dark:text-emerald-300 text-xs font-bold">Ropa y Calzado</span>
+              <span class="text-xs text-gray-500"><i class="fa-regular fa-clock"></i> 8:30 - 19:30</span>
+            </div>
+            <h3 class="text-lg font-bold mb-1">Feria 28 de Julio</h3>
+            <p class="text-xs text-gray-600 dark:text-gray-300 mb-3">Gran variedad en <strong>ropa urbana, deportiva, zapatillas, buzos y accesorios</strong> tanto al por menor como por mayor.</p>
+            <div class="mt-auto pt-3 border-t border-gray-100 dark:border-gray-800 flex items-center justify-between text-xs">
+              <span class="text-gray-500 dark:text-gray-400"><i class="fa-solid fa-bus text-tacna-red"></i> Rutas: 202, 11</span>
+              <button onclick="goToRoute('28julio')" class="font-bold text-tacna-red dark:text-tacna-gold hover:underline">Ver ruta →</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Mercadillo Gamarra -->
+        <article class="editable-card-wrapper bg-white dark:bg-gray-900 rounded-3xl overflow-hidden shadow-sm border border-gray-100 dark:border-gray-800 flex flex-col">
+          <button type="button" onclick="this.parentElement.remove(); saveDraft();" class="editor-delete-btn" title="Eliminar cuadro"><i class="fa-solid fa-trash"></i></button>
+          <img src="https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Mercadillo Gamarra Tacna" class="h-44 w-full object-cover" onerror="this.src='https://placehold.co/800x400/8E2420/FFFFFF?text=Mercadillo+Gamarra'">
+          <div class="p-5 flex-1 flex flex-col">
+            <div class="flex items-center justify-between mb-2">
+              <span class="px-2.5 py-0.5 rounded-full bg-purple-100 dark:bg-purple-950/60 text-purple-800 dark:text-purple-300 text-xs font-bold">Distrito Albarracín</span>
+              <span class="text-xs text-gray-500"><i class="fa-regular fa-clock"></i> 9:00 - 20:00</span>
+            </div>
+            <h3 class="text-lg font-bold mb-1">Mercadillo Gamarra</h3>
+            <p class="text-xs text-gray-600 dark:text-gray-300 mb-3">Ubicado en el cono sur (Albarracín). Destaca por sus <strong>precios bajos en ropa peruana de algodón, jeans y textiles</strong>.</p>
+            <div class="mt-auto pt-3 border-t border-gray-100 dark:border-gray-800 flex items-center justify-between text-xs">
+              <span class="text-gray-500 dark:text-gray-400"><i class="fa-solid fa-bus text-tacna-red"></i> Rutas: 202, B</span>
+              <button onclick="goToRoute('gamarra')" class="font-bold text-tacna-red dark:text-tacna-gold hover:underline">Ver ruta →</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Av. Coronel Mendoza -->
+        <article class="editable-card-wrapper bg-white dark:bg-gray-900 rounded-3xl overflow-hidden shadow-sm border border-gray-100 dark:border-gray-800 flex flex-col md:col-span-2">
+          <button type="button" onclick="this.parentElement.remove(); saveDraft();" class="editor-delete-btn" title="Eliminar cuadro"><i class="fa-solid fa-trash"></i></button>
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Av. Coronel Mendoza" class="h-44 w-full object-cover" onerror="this.src='https://placehold.co/1000x400/6E1423/FFFFFF?text=Av+Coronel+Mendoza'">
+          <div class="p-5 flex-1 flex flex-col">
+            <div class="flex items-center justify-between mb-2">
+              <span class="px-2.5 py-0.5 rounded-full bg-blue-100 dark:bg-blue-950/60 text-blue-800 dark:text-blue-300 text-xs font-bold">Corredor Comercial</span>
+              <span class="text-xs text-gray-500"><i class="fa-regular fa-clock"></i> 9:00 - 21:00</span>
+            </div>
+            <h3 class="text-lg font-bold mb-1">Av. Coronel Mendoza</h3>
+            <p class="text-xs text-gray-600 dark:text-gray-300 mb-3">Avenida principal que concentra múltiples galerías como Polvos Rosados, Mercadillo Bolognesi y tiendas de <strong>celulares, zapatillas, óptica y tecnología</strong>. Puedes caminar desde el centro en unos 15 minutos o tomar taxi por S/ 6 - S/ 7.</p>
+            <div class="mt-auto pt-3 border-t border-gray-100 dark:border-gray-800 flex items-center justify-between text-xs">
+              <span class="text-gray-500 dark:text-gray-400"><i class="fa-solid fa-location-dot text-tacna-red"></i> A 15 min a pie del Paseo Cívico</span>
+              <button onclick="switchTab('rutas')" class="font-bold text-tacna-red dark:text-tacna-gold hover:underline">Pedir taxi o ruta →</button>
+            </div>
+          </div>
+        </article>
+      <article class="editable-card-wrapper bg-white dark:bg-gray-900 rounded-3xl overflow-hidden shadow-sm border border-gray-100 dark:border-gray-800 flex flex-col">
+            <button type="button" onclick="this.parentElement.remove(); saveDraft();" class="editor-delete-btn" title="Eliminar cuadro"><i class="fa-solid fa-trash"></i></button>
+            <img src="https://placehold.co/800x400/8E2420/FFFFFF?text=Nuevo+Mercadillo" alt="Nuevo Mercadillo" class="h-44 w-full object-cover">
+            <div class="p-5 flex-1 flex flex-col">
+              <div class="flex items-center justify-between mb-2">
+                <span class="px-2.5 py-0.5 rounded-full bg-red-100 dark:bg-red-950/60 text-tacna-red dark:text-red-300 text-xs font-bold">Nuevo</span>
+                <span class="text-xs text-gray-500"><i class="fa-regular fa-clock"></i> 9:00 - 20:00</span>
+              </div>
+              <h3 class="text-lg font-bold mb-1">Nueva Tienda o Galería</h3>
+              <p class="text-xs text-gray-600 dark:text-gray-300 mb-3">Edita aquí los productos que ofrece y su dirección.</p>
+              <div class="mt-auto pt-3 border-t border-gray-100 dark:border-gray-800 flex items-center justify-between text-xs">
+                <span class="text-gray-500 dark:text-gray-400"><i class="fa-solid fa-bus text-tacna-red"></i> Rutas: Centro</span>
+                <button onclick="switchTab('rutas')" class="font-bold text-tacna-red dark:text-tacna-gold hover:underline">Ver ruta →</button>
+              </div>
+            </div>
+          </article></div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- PESTAÑA 4: TURISMO Y TOURS                 -->
+    <!-- ========================================== -->
+    <section id="tab-turismo" class="tab-content space-y-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+        <div>
+          <h1 class="text-2xl sm:text-3xl font-extrabold text-tacna-red dark:text-tacna-sand">Turismo y Tours</h1>
+          <p class="text-sm text-gray-600 dark:text-gray-400">Descubre la historia, paisajes y aguas termales de Tacna.</p>
+        </div>
+        <button type="button" onclick="addCardToGrid('grid-turismo-lugares', 'turismo')" class="editor-add-bar px-3 py-1.5 rounded-lg bg-tacna-gold/20 text-tacna-red dark:text-tacna-gold text-xs font-bold items-center gap-1 hover:bg-tacna-gold/30 self-start">
+          <i class="fa-solid fa-plus"></i> Añadir lugar turístico
+        </button>
+      </div>
+
+      <!-- Lugares Imperdibles -->
+      <div id="grid-turismo-lugares" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div class="editable-card-wrapper bg-white dark:bg-gray-900 rounded-2xl overflow-hidden shadow-sm border border-gray-100 dark:border-gray-800">
+          <button type="button" onclick="this.parentElement.remove(); saveDraft();" class="editor-delete-btn" title="Eliminar cuadro"><i class="fa-solid fa-trash"></i></button>
+          <img src="https://images.unsplash.com/photo-1589394815804-964ed0be2eb5?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Paseo Cívico y Arco Parabólico" class="h-40 w-full object-cover">
+          <div class="p-4">
+            <h3 class="font-bold text-base">Paseo Cívico, Catedral y Arco Parabólico</h3>
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-1">Corazón histórico de la ciudad. Imperdible tomarse fotos al atardecer frente a la Pileta Ornamental.</p>
+          </div>
+        </div>
+        <div class="editable-card-wrapper bg-white dark:bg-gray-900 rounded-2xl overflow-hidden shadow-sm border border-gray-100 dark:border-gray-800">
+          <button type="button" onclick="this.parentElement.remove(); saveDraft();" class="editor-delete-btn" title="Eliminar cuadro"><i class="fa-solid fa-trash"></i></button>
+          <img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Museo Ferroviario de Tacna" class="h-40 w-full object-cover">
+          <div class="p-4">
+            <h3 class="font-bold text-base">Museo Ferroviario Nacional</h3>
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-1">Conserva locomotoras y vagones de la histórica línea Tacna - Arica. Entrada económica.</p>
+          </div>
+        </div>
+        <div class="editable-card-wrapper bg-white dark:bg-gray-900 rounded-2xl overflow-hidden shadow-sm border border-gray-100 dark:border-gray-800">
+          <button type="button" onclick="this.parentElement.remove(); saveDraft();" class="editor-delete-btn" title="Eliminar cuadro"><i class="fa-solid fa-trash"></i></button>
+          <img src="https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Complejo Monumental Alto de la Alianza" class="h-40 w-full object-cover">
+          <div class="p-4">
+            <h3 class="font-bold text-base">Alto de la Alianza</h3>
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-1">Complejo monumental y museo de sitio con una vista panorámica impresionante de toda Tacna.</p>
+          </div>
+        </div>
+        <div class="editable-card-wrapper bg-white dark:bg-gray-900 rounded-2xl overflow-hidden shadow-sm border border-gray-100 dark:border-gray-800">
+          <button type="button" onclick="this.parentElement.remove(); saveDraft();" class="editor-delete-btn" title="Eliminar cuadro"><i class="fa-solid fa-trash"></i></button>
+          <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Baños Termales de Calientes" class="h-40 w-full object-cover">
+          <div class="p-4">
+            <h3 class="font-bold text-base">Valle Viejo y Calientes</h3>
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-1">Piscinas y pozas privadas de aguas termales medicinales a solo 30 minutos de la ciudad.</p>
+          </div>
+        </div>
+        <div class="editable-card-wrapper bg-white dark:bg-gray-900 rounded-2xl overflow-hidden shadow-sm border border-gray-100 dark:border-gray-800">
+          <button type="button" onclick="this.parentElement.remove(); saveDraft();" class="editor-delete-btn" title="Eliminar cuadro"><i class="fa-solid fa-trash"></i></button>
+          <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Petroglifos de Miculla" class="h-40 w-full object-cover">
+          <div class="p-4">
+            <h3 class="font-bold text-base">Petroglifos de Miculla</h3>
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-1">Caminata arqueológica y puente colgante entre grabados rupestres en medio del paisaje desértico.</p>
+          </div>
+        </div>
+      <div class="editable-card-wrapper bg-white dark:bg-gray-900 rounded-2xl overflow-hidden shadow-sm border border-gray-100 dark:border-gray-800">
+            <button type="button" onclick="this.parentElement.remove(); saveDraft();" class="editor-delete-btn" title="Eliminar cuadro"><i class="fa-solid fa-trash"></i></button>
+            <img src="https://placehold.co/800x400/6E1423/FFFFFF?text=Nuevo+Lugar+Turistico" alt="Nuevo Lugar" class="h-40 w-full object-cover">
+            <div class="p-4">
+              <h3 class="font-bold text-base">Nuevo Lugar Turístico</h3>
+              <p class="text-xs text-gray-500 dark:text-gray-400 mt-1">Escribe la descripción e información útil para el visitante.</p>
+            </div>
+          </div></div>
+
+      <!-- Agencias de Turismo -->
+      <div class="space-y-4">
+        <div class="flex items-center justify-between">
+          <h2 class="text-xl font-bold flex items-center gap-2">
+            <i class="fa-solid fa-map-location-dot text-tacna-gold"></i> Agencias de Turismo Recomendadas
+          </h2>
+          <button type="button" onclick="addCardToGrid('grid-turismo-agencias', 'agencia')" class="editor-add-bar px-3 py-1.5 rounded-lg bg-tacna-gold/20 text-tacna-red dark:text-tacna-gold text-xs font-bold items-center gap-1 hover:bg-tacna-gold/30">
+            <i class="fa-solid fa-plus"></i> Añadir agencia
+          </button>
+        </div>
+        <div id="grid-turismo-agencias" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="editable-card-wrapper bg-white dark:bg-gray-900 rounded-2xl p-5 shadow-sm border border-gray-100 dark:border-gray-800 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <button type="button" onclick="this.parentElement.remove(); saveDraft();" class="editor-delete-btn" title="Eliminar cuadro"><i class="fa-solid fa-trash"></i></button>
+            <div>
+              <h3 class="font-bold text-lg">Tacna Expeditions</h3>
+              <p class="text-xs text-gray-500 dark:text-gray-400 mb-2">City Tour + Alto de la Alianza + Ruta del Pisco y Vino</p>
+              <span class="inline-block px-3 py-1 rounded-full bg-amber-100 dark:bg-amber-950/60 text-amber-800 dark:text-amber-300 text-xs font-bold">Desde S/ 55 por persona</span>
+            </div>
+            <a href="https://wa.me/51999999999?text=Hola%20Tacna%20Expeditions,%20te%20escribo%20desde%20Tacna%20Go.%20Quiero%20reservar%20un%20tour." target="_blank" rel="noopener" class="px-5 py-2.5 rounded-xl bg-green-600 hover:bg-green-700 text-white text-sm font-semibold flex items-center justify-center gap-2 whitespace-nowrap">
+              <i class="fa-brands fa-whatsapp text-lg"></i> Reservar
+            </a>
+          </div>
+
+          <div class="editable-card-wrapper bg-white dark:bg-gray-900 rounded-2xl p-5 shadow-sm border border-gray-100 dark:border-gray-800 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <button type="button" onclick="this.parentElement.remove(); saveDraft();" class="editor-delete-btn" title="Eliminar cuadro"><i class="fa-solid fa-trash"></i></button>
+            <div>
+              <h3 class="font-bold text-lg">Heroica Tours Perú</h3>
+              <p class="text-xs text-gray-500 dark:text-gray-400 mb-2">Full Day Valle Viejo, Miculla y Baños Termales de Calientes</p>
+              <span class="inline-block px-3 py-1 rounded-full bg-amber-100 dark:bg-amber-950/60 text-amber-800 dark:text-amber-300 text-xs font-bold">Desde S/ 70 por persona</span>
+            </div>
+            <a href="https://wa.me/51999999999?text=Hola%20Heroica%20Tours,%20te%20escribo%20desde%20Tacna%20Go.%20Quiero%20info%20del%20Full%20Day%20Miculla." target="_blank" rel="noopener" class="px-5 py-2.5 rounded-xl bg-green-600 hover:bg-green-700 text-white text-sm font-semibold flex items-center justify-center gap-2 whitespace-nowrap">
+              <i class="fa-brands fa-whatsapp text-lg"></i> Reservar
+            </a>
+          </div>
+        <div class="editable-card-wrapper bg-white dark:bg-gray-900 rounded-2xl p-5 shadow-sm border border-gray-100 dark:border-gray-800 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <button type="button" onclick="this.parentElement.remove(); saveDraft();" class="editor-delete-btn" title="Eliminar cuadro"><i class="fa-solid fa-trash"></i></button>
+            <div>
+              <h3 class="font-bold text-lg">Nueva Agencia de Turismo</h3>
+              <p class="text-xs text-gray-500 dark:text-gray-400 mb-2">Tours disponibles y servicios incluidos.</p>
+              <span class="inline-block px-3 py-1 rounded-full bg-amber-100 dark:bg-amber-950/60 text-amber-800 dark:text-amber-300 text-xs font-bold">Desde S/ 50 por persona</span>
+            </div>
+            <a href="https://wa.me/51999999999" target="_blank" rel="noopener" class="px-5 py-2.5 rounded-xl bg-green-600 hover:bg-green-700 text-white text-sm font-semibold flex items-center justify-center gap-2 whitespace-nowrap">
+              <i class="fa-brands fa-whatsapp text-lg"></i> Reservar
+            </a>
+          </div></div>
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- PESTAÑA 5: GASTRONOMÍA Y HOTELES           -->
+    <!-- ========================================== -->
+    <section id="tab-gastronomia" class="tab-content space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+        <div>
+          <h1 class="text-2xl sm:text-3xl font-extrabold text-tacna-red dark:text-tacna-sand">Gastronomía y Hoteles</h1>
+          <p class="text-sm text-gray-600 dark:text-gray-400">Sabores imperdibles de Tacna y alojamientos para cada presupuesto.</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2 self-start">
+          <button type="button" onclick="addCardToGrid('grid-gastro', 'gastro')" class="editor-add-bar px-3 py-1.5 rounded-lg bg-tacna-gold/20 text-tacna-red dark:text-tacna-gold text-xs font-bold items-center gap-1 hover:bg-tacna-gold/30">
+            <i class="fa-solid fa-plus"></i> Añadir local
+          </button>
+          <!-- Filtros -->
+          <div class="flex items-center gap-1 bg-gray-100 dark:bg-gray-800 p-1 rounded-xl">
+            <button onclick="filterGastro('all', this)" class="gastro-filter-btn px-4 py-1.5 rounded-lg text-xs font-bold bg-tacna-red text-white">Todos</button>
+            <button onclick="filterGastro('restaurante', this)" class="gastro-filter-btn px-4 py-1.5 rounded-lg text-xs font-bold text-gray-600 dark:text-gray-300">Restaurantes</button>
+            <button onclick="filterGastro('hotel', this)" class="gastro-filter-btn px-4 py-1.5 rounded-lg text-xs font-bold text-gray-600 dark:text-gray-300">Hoteles</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="grid-gastro" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Restaurante 1 -->
+        <div class="gastro-item editable-card-wrapper" data-category="restaurante">
+          <button type="button" onclick="this.parentElement.remove(); saveDraft();" class="editor-delete-btn" title="Eliminar cuadro"><i class="fa-solid fa-trash"></i></button>
+          <div class="bg-white dark:bg-gray-900 rounded-3xl overflow-hidden shadow-sm border border-gray-100 dark:border-gray-800 h-full flex flex-col">
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Picante a la Tacneña" class="h-44 w-full object-cover">
+            <div class="p-5 flex-1 flex flex-col">
+              <div class="flex justify-between items-center mb-2">
+                <span class="px-2.5 py-0.5 rounded-full bg-orange-100 dark:bg-orange-950/60 text-orange-700 dark:text-orange-300 text-xs font-bold">Restaurante</span>
+                <span class="text-xs font-bold text-gray-700 dark:text-gray-300">S/ 25 - S/ 45</span>
+              </div>
+              <h3 class="font-bold text-lg">La Glorieta Tacneña</h3>
+              <p class="text-xs text-gray-500 dark:text-gray-400 mb-3">Especialidad: <strong>Picante a la Tacneña, Pastel de Choclo</strong> y Pisco Sour artesanal.</p>
+              <a href="https://wa.me/51999999999?text=Hola%20La%20Glorieta,%20te%20escribo%20desde%20Tacna%20Go.%20Quiero%20reservar%20una%20mesa." target="_blank" rel="noopener" class="mt-auto py-2 rounded-xl bg-green-600 hover:bg-green-700 text-white text-xs font-bold flex items-center justify-center gap-1.5">
+                <i class="fa-brands fa-whatsapp text-sm"></i> Consultar / Reservar
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Restaurante 2 -->
+        <div class="gastro-item editable-card-wrapper" data-category="restaurante">
+          <button type="button" onclick="this.parentElement.remove(); saveDraft();" class="editor-delete-btn" title="Eliminar cuadro"><i class="fa-solid fa-trash"></i></button>
+          <div class="bg-white dark:bg-gray-900 rounded-3xl overflow-hidden shadow-sm border border-gray-100 dark:border-gray-800 h-full flex flex-col">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Chicharrón de Chancho" class="h-44 w-full object-cover">
+            <div class="p-5 flex-1 flex flex-col">
+              <div class="flex justify-between items-center mb-2">
+                <span class="px-2.5 py-0.5 rounded-full bg-orange-100 dark:bg-orange-950/60 text-orange-700 dark:text-orange-300 text-xs font-bold">Restaurante</span>
+                <span class="text-xs font-bold text-gray-700 dark:text-gray-300">S/ 30 - S/ 50</span>
+              </div>
+              <h3 class="font-bold text-lg">Rincón del Valle Viejo</h3>
+              <p class="text-xs text-gray-500 dark:text-gray-400 mb-3">Tradicional <strong>Chicharrón de Chancho</strong>, Cuy Chactado y vinos locales en ambiente campestre.</p>
+              <a href="https://wa.me/51999999999?text=Hola%20Rinc%C3%B3n%20del%20Valle%20Viejo,%20te%20escribo%20desde%20Tacna%20Go.%20Quiero%20consultar%20horarios." target="_blank" rel="noopener" class="mt-auto py-2 rounded-xl bg-green-600 hover:bg-green-700 text-white text-xs font-bold flex items-center justify-center gap-1.5">
+                <i class="fa-brands fa-whatsapp text-sm"></i> Consultar / Reservar
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hotel 1 -->
+        <div class="gastro-item editable-card-wrapper" data-category="hotel">
+          <button type="button" onclick="this.parentElement.remove(); saveDraft();" class="editor-delete-btn" title="Eliminar cuadro"><i class="fa-solid fa-trash"></i></button>
+          <div class="bg-white dark:bg-gray-900 rounded-3xl overflow-hidden shadow-sm border border-gray-100 dark:border-gray-800 h-full flex flex-col">
+            <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Hotel Boutique Casa del Sol" class="h-44 w-full object-cover">
+            <div class="p-5 flex-1 flex flex-col">
+              <div class="flex justify-between items-center mb-2">
+                <span class="px-2.5 py-0.5 rounded-full bg-indigo-100 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 text-xs font-bold">Hotel Boutique</span>
+                <span class="text-xs font-bold text-gray-700 dark:text-gray-300">S/ 190 / noche</span>
+              </div>
+              <h3 class="font-bold text-lg">Casa del Sol Boutique</h3>
+              <p class="text-xs text-gray-500 dark:text-gray-400 mb-3">A 2 cuadras del Paseo Cívico. Incluye desayuno buffet, Wi-Fi de alta velocidad y cochera.</p>
+              <a href="https://wa.me/51999999999?text=Hola%20Casa%20del%20Sol,%20te%20escribo%20desde%20Tacna%20Go.%20Quiero%20consultar%20disponibilidad." target="_blank" rel="noopener" class="mt-auto py-2 rounded-xl bg-green-600 hover:bg-green-700 text-white text-xs font-bold flex items-center justify-center gap-1.5">
+                <i class="fa-brands fa-whatsapp text-sm"></i> Consultar disponibilidad
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hotel 2 -->
+        <div class="gastro-item editable-card-wrapper" data-category="hotel">
+          <button type="button" onclick="this.parentElement.remove(); saveDraft();" class="editor-delete-btn" title="Eliminar cuadro"><i class="fa-solid fa-trash"></i></button>
+          <div class="bg-white dark:bg-gray-900 rounded-3xl overflow-hidden shadow-sm border border-gray-100 dark:border-gray-800 h-full flex flex-col">
+            <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Hotel Heroica Centro" class="h-44 w-full object-cover">
+            <div class="p-5 flex-1 flex flex-col">
+              <div class="flex justify-between items-center mb-2">
+                <span class="px-2.5 py-0.5 rounded-full bg-indigo-100 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 text-xs font-bold">Hotel Céntrico</span>
+                <span class="text-xs font-bold text-gray-700 dark:text-gray-300">S/ 120 / noche</span>
+              </div>
+              <h3 class="font-bold text-lg">Gran Hotel Heroica</h3>
+              <p class="text-xs text-gray-500 dark:text-gray-400 mb-3">Excelente ubicación en Av. San Martín, cerca de casas de cambio, bancos y restaurantes.</p>
+              <a href="https://wa.me/51999999999?text=Hola%20Gran%20Hotel%20Heroica,%20te%20escribo%20desde%20Tacna%20Go.%20Quiero%20reservar." target="_blank" rel="noopener" class="mt-auto py-2 rounded-xl bg-green-600 hover:bg-green-700 text-white text-xs font-bold flex items-center justify-center gap-1.5">
+                <i class="fa-brands fa-whatsapp text-sm"></i> Consultar disponibilidad
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hotel 3 -->
+        <div class="gastro-item editable-card-wrapper" data-category="hotel">
+          <button type="button" onclick="this.parentElement.remove(); saveDraft();" class="editor-delete-btn" title="Eliminar cuadro"><i class="fa-solid fa-trash"></i></button>
+          <div class="bg-white dark:bg-gray-900 rounded-3xl overflow-hidden shadow-sm border border-gray-100 dark:border-gray-800 h-full flex flex-col">
+            <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Hostal Tacna Express" class="h-44 w-full object-cover">
+            <div class="p-5 flex-1 flex flex-col">
+              <div class="flex justify-between items-center mb-2">
+                <span class="px-2.5 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 text-xs font-bold">Económico</span>
+                <span class="text-xs font-bold text-gray-700 dark:text-gray-300">S/ 65 / noche</span>
+              </div>
+              <h3 class="font-bold text-lg">Hostal Tacna Express</h3>
+              <p class="text-xs text-gray-500 dark:text-gray-400 mb-3">A 5 min del Terminal Terrestre. Habitaciones limpias con baño privado, agua caliente y TV.</p>
+              <a href="https://wa.me/51999999999?text=Hola%20Hostal%20Tacna%20Express,%20te%20escribo%20desde%20Tacna%20Go.%20Busco%20habitaci%C3%B3n%20para%20hoy." target="_blank" rel="noopener" class="mt-auto py-2 rounded-xl bg-green-600 hover:bg-green-700 text-white text-xs font-bold flex items-center justify-center gap-1.5">
+                <i class="fa-brands fa-whatsapp text-sm"></i> Consultar disponibilidad
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- PESTAÑA 6: SALUD Y SERVICIOS               -->
+    <!-- ========================================== -->
+    <section id="tab-salud" class="tab-content space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+        <div>
+          <h1 class="text-2xl sm:text-3xl font-extrabold text-tacna-red dark:text-tacna-sand">Salud y Servicios</h1>
+          <p class="text-sm text-gray-600 dark:text-gray-400">Ópticas, odontología, clínicas y laboratorios confiables muy buscados en Tacna.</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2 self-start">
+          <button type="button" onclick="addCardToGrid('grid-salud', 'salud')" class="editor-add-bar px-3 py-1.5 rounded-lg bg-tacna-gold/20 text-tacna-red dark:text-tacna-gold text-xs font-bold items-center gap-1 hover:bg-tacna-gold/30">
+            <i class="fa-solid fa-plus"></i> Añadir servicio
+          </button>
+          <!-- Filtros Salud -->
+          <div class="flex flex-wrap items-center gap-1 bg-gray-100 dark:bg-gray-800 p-1 rounded-xl">
+            <button onclick="filterSalud('all', this)" class="salud-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-tacna-red text-white">Todos</button>
+            <button onclick="filterSalud('optica', this)" class="salud-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold text-gray-600 dark:text-gray-300">Ópticas</button>
+            <button onclick="filterSalud('dental', this)" class="salud-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold text-gray-600 dark:text-gray-300">Odontología</button>
+            <button onclick="filterSalud('clinica', this)" class="salud-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold text-gray-600 dark:text-gray-300">Clínicas</button>
+            <button onclick="filterSalud('estetica', this)" class="salud-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold text-gray-600 dark:text-gray-300">Otros</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="grid-salud" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Óptica 1 -->
+        <div class="salud-item editable-card-wrapper" data-category="optica">
+          <button type="button" onclick="this.parentElement.remove(); saveDraft();" class="editor-delete-btn" title="Eliminar cuadro"><i class="fa-solid fa-trash"></i></button>
+          <div class="bg-white dark:bg-gray-900 rounded-3xl overflow-hidden shadow-sm border border-gray-100 dark:border-gray-800 h-full flex flex-col">
+            <img src="https://images.unsplash.com/photo-1574258495973-f010dfbb5371?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Óptica Visión Tacna" class="h-44 w-full object-cover" onerror="this.src='https://placehold.co/800x400/8E2420/FFFFFF?text=Optica+Tacna'">
+            <div class="p-5 flex-1 flex flex-col">
+              <div class="flex justify-between items-center mb-2">
+                <span class="px-2.5 py-0.5 rounded-full bg-teal-100 dark:bg-teal-950/60 text-teal-700 dark:text-teal-300 text-xs font-bold">Óptica</span>
+                <span class="text-xs font-bold text-gray-700 dark:text-gray-300">Entrega en 24h</span>
+              </div>
+              <h3 class="font-bold text-lg">Óptica Visión Tacna</h3>
+              <p class="text-xs text-gray-500 dark:text-gray-400 mb-3">Medición computarizada gratis, lunas <strong>antireflejo, blue defense y monturas</strong> de marca en Av. Bolognesi.</p>
+              <a href="https://wa.me/51999999999?text=Hola%20%C3%93ptica%20Visi%C3%B3n%20Tacna,%20te%20escribo%20desde%20Tacna%20Go.%20Quiero%20agendar%20una%20medici%C3%B3n%20de%20vista." target="_blank" rel="noopener" class="mt-auto py-2 rounded-xl bg-green-600 hover:bg-green-700 text-white text-xs font-bold flex items-center justify-center gap-1.5">
+                <i class="fa-brands fa-whatsapp text-sm"></i> Cotizar por WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dental 1 -->
+        <div class="salud-item editable-card-wrapper" data-category="dental">
+          <button type="button" onclick="this.parentElement.remove(); saveDraft();" class="editor-delete-btn" title="Eliminar cuadro"><i class="fa-solid fa-trash"></i></button>
+          <div class="bg-white dark:bg-gray-900 rounded-3xl overflow-hidden shadow-sm border border-gray-100 dark:border-gray-800 h-full flex flex-col">
+            <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Clínica Dental Heroica" class="h-44 w-full object-cover" onerror="this.src='https://placehold.co/800x400/6E1423/FFFFFF?text=Odontologia+Tacna'">
+            <div class="p-5 flex-1 flex flex-col">
+              <div class="flex justify-between items-center mb-2">
+                <span class="px-2.5 py-0.5 rounded-full bg-blue-100 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300 text-xs font-bold">Odontología</span>
+                <span class="text-xs font-bold text-gray-700 dark:text-gray-300">Urgencias y Citas</span>
+              </div>
+              <h3 class="font-bold text-lg">Clínica Dental Heroica</h3>
+              <p class="text-xs text-gray-500 dark:text-gray-400 mb-3"><strong>Limpieza dental, blanqueamiento, diseño de sonrisa, implantes y ortodoncia</strong> con especialistas certificados.</p>
+              <a href="https://wa.me/51999999999?text=Hola%20Cl%C3%ADnica%20Dental%20Heroica,%20te%20escribo%20desde%20Tacna%20Go.%20Quiero%20consultar%20precios%20y%20citas." target="_blank" rel="noopener" class="mt-auto py-2 rounded-xl bg-green-600 hover:bg-green-700 text-white text-xs font-bold flex items-center justify-center gap-1.5">
+                <i class="fa-brands fa-whatsapp text-sm"></i> Agendar cita
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Clínica Médica -->
+        <div class="salud-item editable-card-wrapper" data-category="clinica">
+          <button type="button" onclick="this.parentElement.remove(); saveDraft();" class="editor-delete-btn" title="Eliminar cuadro"><i class="fa-solid fa-trash"></i></button>
+          <div class="bg-white dark:bg-gray-900 rounded-3xl overflow-hidden shadow-sm border border-gray-100 dark:border-gray-800 h-full flex flex-col">
+            <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Centro Médico del Sur" class="h-44 w-full object-cover" onerror="this.src='https://placehold.co/800x400/C59B27/FFFFFF?text=Clinica+Tacna'">
+            <div class="p-5 flex-1 flex flex-col">
+              <div class="flex justify-between items-center mb-2">
+                <span class="px-2.5 py-0.5 rounded-full bg-red-100 dark:bg-red-950/60 text-red-700 dark:text-red-300 text-xs font-bold">Clínica 24h</span>
+                <span class="text-xs font-bold text-gray-700 dark:text-gray-300">Atención Rápida</span>
+              </div>
+              <h3 class="font-bold text-lg">Clínica &amp; Policlínico del Sur</h3>
+              <p class="text-xs text-gray-500 dark:text-gray-400 mb-3">Consultas en <strong>Medicina General, Oftalmología, Pediatría, Rayos X y Urgencias</strong> a 5 min del Paseo Cívico.</p>
+              <a href="https://wa.me/51999999999?text=Hola%20Cl%C3%ADnica%20del%20Sur,%20te%20escribo%20desde%20Tacna%20Go.%20Quiero%20informaci%C3%B3n%20de%20especialidades." target="_blank" rel="noopener" class="mt-auto py-2 rounded-xl bg-green-600 hover:bg-green-700 text-white text-xs font-bold flex items-center justify-center gap-1.5">
+                <i class="fa-brands fa-whatsapp text-sm"></i> Consultar especialistas
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Estética y Spa -->
+        <div class="salud-item editable-card-wrapper" data-category="estetica">
+          <button type="button" onclick="this.parentElement.remove(); saveDraft();" class="editor-delete-btn" title="Eliminar cuadro"><i class="fa-solid fa-trash"></i></button>
+          <div class="bg-white dark:bg-gray-900 rounded-3xl overflow-hidden shadow-sm border border-gray-100 dark:border-gray-800 h-full flex flex-col">
+            <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Centro Estético y Spa Tacna" class="h-44 w-full object-cover" onerror="this.src='https://placehold.co/800x400/8E2420/FFFFFF?text=Estetica+y+Spa'">
+            <div class="p-5 flex-1 flex flex-col">
+              <div class="flex justify-between items-center mb-2">
+                <span class="px-2.5 py-0.5 rounded-full bg-purple-100 dark:bg-purple-950/60 text-purple-700 dark:text-purple-300 text-xs font-bold">Estética &amp; Spa</span>
+                <span class="text-xs font-bold text-gray-700 dark:text-gray-300">Con reserva</span>
+              </div>
+              <h3 class="font-bold text-lg">Centro Estético &amp; Spa Aura</h3>
+              <p class="text-xs text-gray-500 dark:text-gray-400 mb-3">Limpieza facial profunda, <strong>masajes relajantes, dermatología cosmética</strong> y tratamientos rejuvenecedores.</p>
+              <a href="https://wa.me/51999999999?text=Hola%20Spa%20Aura,%20te%20escribo%20desde%20Tacna%20Go.%20Quiero%20reservar%20una%20sesi%C3%B3n." target="_blank" rel="noopener" class="mt-auto py-2 rounded-xl bg-green-600 hover:bg-green-700 text-white text-xs font-bold flex items-center justify-center gap-1.5">
+                <i class="fa-brands fa-whatsapp text-sm"></i> Reservar sesión
+              </a>
+            </div>
+          </div>
+        </div>
+      <div class="salud-item editable-card-wrapper" data-category="clinica">
+            <button type="button" onclick="this.parentElement.remove(); saveDraft();" class="editor-delete-btn" title="Eliminar cuadro"><i class="fa-solid fa-trash"></i></button>
+            <div class="bg-white dark:bg-gray-900 rounded-3xl overflow-hidden shadow-sm border border-gray-100 dark:border-gray-800 h-full flex flex-col">
+              <img src="https://placehold.co/800x400/8E2420/FFFFFF?text=Nuevo+Servicio+de+Salud" alt="Nuevo Servicio" class="h-44 w-full object-cover">
+              <div class="p-5 flex-1 flex flex-col">
+                <div class="flex justify-between items-center mb-2">
+                  <span class="px-2.5 py-0.5 rounded-full bg-teal-100 dark:bg-teal-950/60 text-teal-700 dark:text-teal-300 text-xs font-bold">Servicio</span>
+                  <span class="text-xs font-bold text-gray-700 dark:text-gray-300">Horario</span>
+                </div>
+                <h3 class="font-bold text-lg">Nuevo Centro de Salud</h3>
+                <p class="text-xs text-gray-500 dark:text-gray-400 mb-3">Descripción de especialidades y dirección en Tacna.</p>
+                <a href="https://wa.me/51999999999" target="_blank" rel="noopener" class="mt-auto py-2 rounded-xl bg-green-600 hover:bg-green-700 text-white text-xs font-bold flex items-center justify-center gap-1.5">
+                  <i class="fa-brands fa-whatsapp text-sm"></i> Consultar por WhatsApp
+                </a>
+              </div>
+            </div>
+          </div></div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- PESTAÑA 7: UTILIDADES Y EMERGENCIAS        -->
+    <!-- ========================================== -->
+    <section id="tab-utilidades" class="tab-content space-y-8">
+      <div>
+        <h1 class="text-2xl sm:text-3xl font-extrabold text-tacna-red dark:text-tacna-sand">Utilidades y Emergencias</h1>
+        <p class="text-sm text-gray-600 dark:text-gray-400">Conversor de moneda, teléfonos de ayuda y datos clave para tu estadía.</p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <!-- Conversor de Moneda -->
+        <div class="bg-white dark:bg-gray-900 rounded-3xl p-6 shadow-sm border border-gray-100 dark:border-gray-800">
+          <h2 class="text-lg font-bold mb-1 flex items-center gap-2">
+            <i class="fa-solid fa-coins text-tacna-gold"></i> Conversor Rápido de Moneda
+          </h2>
+          <p class="text-xs text-gray-500 dark:text-gray-400 mb-5">Tipos de cambio referenciales para turistas en Tacna.</p>
+
+          <div class="space-y-4">
+            <div>
+              <label class="block text-xs font-bold text-gray-600 dark:text-gray-300 mb-1">Soles Peruanos (PEN - S/)</label>
+              <input type="number" id="currPEN" value="100" oninput="convertCurrency('PEN')" class="w-full p-3 rounded-xl bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 font-bold text-lg focus:ring-2 focus:ring-tacna-gold outline-none">
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-gray-600 dark:text-gray-300 mb-1">Pesos Chilenos (CLP - $)</label>
+              <input type="number" id="currCLP" oninput="convertCurrency('CLP')" class="w-full p-3 rounded-xl bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 font-bold text-lg focus:ring-2 focus:ring-tacna-gold outline-none">
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-gray-600 dark:text-gray-300 mb-1">Dólares Americanos (USD - $)</label>
+              <input type="number" id="currUSD" oninput="convertCurrency('USD')" class="w-full p-3 rounded-xl bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 font-bold text-lg focus:ring-2 focus:ring-tacna-gold outline-none">
+            </div>
+          </div>
+          <p class="text-[11px] text-gray-400 mt-4">* Ref: 1 USD = S/ 3.75 | 1,000 CLP = S/ 3.90. Verifica en casas de cambio locales antes de cambiar.</p>
+        </div>
+
+        <!-- Números de Emergencia -->
+        <div class="bg-white dark:bg-gray-900 rounded-3xl p-6 shadow-sm border border-gray-100 dark:border-gray-800">
+          <div class="flex items-center justify-between mb-4">
+            <h2 class="text-lg font-bold flex items-center gap-2">
+              <i class="fa-solid fa-phone-volume text-red-600"></i> Teléfonos de Emergencia
+            </h2>
+            <button type="button" onclick="addCardToGrid('grid-util-emergencias', 'emergencia')" class="editor-add-bar px-3 py-1 rounded-lg bg-tacna-gold/20 text-tacna-red dark:text-tacna-gold text-xs font-bold items-center gap-1 hover:bg-tacna-gold/30">
+              <i class="fa-solid fa-plus"></i> Añadir
+            </button>
+          </div>
+          <div id="grid-util-emergencias" class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <a href="tel:105" class="editable-card-wrapper p-4 rounded-2xl bg-red-50 dark:bg-red-950/40 border border-red-100 dark:border-red-900/50 flex items-center justify-between hover:bg-red-100 transition-colors">
+              <button type="button" onclick="event.preventDefault(); this.parentElement.remove(); saveDraft();" class="editor-delete-btn" title="Eliminar cuadro"><i class="fa-solid fa-trash"></i></button>
+              <div>
+                <p class="font-bold text-sm">Policía de Turismo</p>
+                <p class="text-xs text-gray-500 dark:text-gray-400">Emergencias PNP</p>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-red-600 text-white text-xs font-bold">105</span>
+            </a>
+            <a href="tel:052427070" class="editable-card-wrapper p-4 rounded-2xl bg-blue-50 dark:bg-blue-950/40 border border-blue-100 dark:border-blue-900/50 flex items-center justify-between hover:bg-blue-100 transition-colors">
+              <button type="button" onclick="event.preventDefault(); this.parentElement.remove(); saveDraft();" class="editor-delete-btn" title="Eliminar cuadro"><i class="fa-solid fa-trash"></i></button>
+              <div>
+                <p class="font-bold text-sm">Serenazgo Tacna</p>
+                <p class="text-xs text-gray-500 dark:text-gray-400">Seguridad Ciudadana</p>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-blue-600 text-white text-xs font-bold">Llamar</span>
+            </a>
+            <a href="tel:116" class="editable-card-wrapper p-4 rounded-2xl bg-amber-50 dark:bg-amber-950/40 border border-amber-100 dark:border-amber-900/50 flex items-center justify-between hover:bg-amber-100 transition-colors">
+              <button type="button" onclick="event.preventDefault(); this.parentElement.remove(); saveDraft();" class="editor-delete-btn" title="Eliminar cuadro"><i class="fa-solid fa-trash"></i></button>
+              <div>
+                <p class="font-bold text-sm">Bomberos</p>
+                <p class="text-xs text-gray-500 dark:text-gray-400">Rescate y fuego</p>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-amber-600 text-white text-xs font-bold">116</span>
+            </a>
+            <a href="tel:052583730" class="editable-card-wrapper p-4 rounded-2xl bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-100 dark:border-emerald-900/50 flex items-center justify-between hover:bg-emerald-100 transition-colors">
+              <button type="button" onclick="event.preventDefault(); this.parentElement.remove(); saveDraft();" class="editor-delete-btn" title="Eliminar cuadro"><i class="fa-solid fa-trash"></i></button>
+              <div>
+                <p class="font-bold text-sm">Hospital Unanue</p>
+                <p class="text-xs text-gray-500 dark:text-gray-400">Urgencias médicas</p>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-emerald-600 text-white text-xs font-bold">Llamar</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Info Útil: Bancos, Farmacias, Frontera -->
+      <div class="space-y-3">
+        <div class="flex justify-end">
+          <button type="button" onclick="addCardToGrid('grid-util-info', 'info')" class="editor-add-bar px-3 py-1.5 rounded-lg bg-tacna-gold/20 text-tacna-red dark:text-tacna-gold text-xs font-bold items-center gap-1 hover:bg-tacna-gold/30">
+            <i class="fa-solid fa-plus"></i> Añadir cuadro informativo
+          </button>
+        </div>
+        <div id="grid-util-info" class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div class="editable-card-wrapper bg-white dark:bg-gray-900 p-5 rounded-2xl border border-gray-100 dark:border-gray-800 shadow-sm">
+            <button type="button" onclick="this.parentElement.remove(); saveDraft();" class="editor-delete-btn" title="Eliminar cuadro"><i class="fa-solid fa-trash"></i></button>
+            <h3 class="font-bold mb-2 flex items-center gap-2 text-tacna-red dark:text-tacna-sand"><i class="fa-solid fa-building-columns"></i> Casas de Cambio y Bancos</h3>
+            <p class="text-xs text-gray-600 dark:text-gray-300">Las mejores tasas de cambio están en <strong>Av. San Martín</strong> (cerca del Paseo Cívico) y <strong>Av. Bolognesi</strong>. Bancos principales: BCP, BBVA, Interbank y Scotiabank.</p>
+          </div>
+          <div class="editable-card-wrapper bg-white dark:bg-gray-900 p-5 rounded-2xl border border-gray-100 dark:border-gray-800 shadow-sm">
+            <button type="button" onclick="this.parentElement.remove(); saveDraft();" class="editor-delete-btn" title="Eliminar cuadro"><i class="fa-solid fa-trash"></i></button>
+            <h3 class="font-bold mb-2 flex items-center gap-2 text-tacna-red dark:text-tacna-sand"><i class="fa-solid fa-pills"></i> Farmacias 24 Horas</h3>
+            <p class="text-xs text-gray-600 dark:text-gray-300">Cadenas como <strong>Inkafarma</strong> y <strong>Mifarma</strong> cuentan con locales cerca del centro y Av. Bolognesi con atención extendida y turnos de 24 horas.</p>
+          </div>
+          <div class="editable-card-wrapper bg-white dark:bg-gray-900 p-5 rounded-2xl border border-gray-100 dark:border-gray-800 shadow-sm">
+            <button type="button" onclick="this.parentElement.remove(); saveDraft();" class="editor-delete-btn" title="Eliminar cuadro"><i class="fa-solid fa-trash"></i></button>
+            <h3 class="font-bold mb-2 flex items-center gap-2 text-tacna-red dark:text-tacna-sand"><i class="fa-solid fa-van-shuttle"></i> Frontera con Chile (Arica)</h3>
+            <p class="text-xs text-gray-600 dark:text-gray-300">Salen buses y colectivos desde el <strong>Terminal Internacional Manuel A. Odría</strong>. Lleva tu DNI o pasaporte vigente y ten presente que no se puede ingresar frutas frescas ni lácteos a Chile.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- BOTÓN DISCRETO DEL OJO ABAJO EN EL MEDIO (SOLO EN UTILIDADES Y EMERGENCIAS) -->
+      <div class="pt-8 pb-4 flex justify-center">
+        <button type="button" onclick="openAdminModal()" aria-label="Panel de edición" title="Modo edición" class="w-11 h-11 rounded-full bg-white/80 dark:bg-gray-900/80 border border-gray-200 dark:border-gray-700 text-lg shadow-sm hover:shadow-md hover:scale-110 opacity-60 hover:opacity-100 transition-all flex items-center justify-center">
+          👁️
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================================== -->
+  <!-- NAVEGACIÓN INFERIOR MÓVIL (APP BAR)        -->
+  <!-- ========================================== -->
+  <nav class="md:hidden fixed bottom-0 left-0 right-0 z-50 bg-white/95 dark:bg-gray-900/95 backdrop-blur-md border-t border-gray-200 dark:border-gray-800 px-2 py-2 flex justify-around items-center shadow-lg">
+    <button onclick="switchTab('inicio')" data-tab="inicio" class="nav-item flex flex-col items-center gap-0.5 text-[10px] font-medium text-gray-500 dark:text-gray-400 active">
+      <i class="fa-solid fa-house text-lg"></i><span>Inicio</span>
+    </button>
+    <button onclick="switchTab('rutas')" data-tab="rutas" class="nav-item flex flex-col items-center gap-0.5 text-[10px] font-medium text-gray-500 dark:text-gray-400">
+      <i class="fa-solid fa-route text-lg"></i><span>Rutas</span>
+    </button>
+    <button onclick="switchTab('compras')" data-tab="compras" class="nav-item flex flex-col items-center gap-0.5 text-[10px] font-medium text-gray-500 dark:text-gray-400">
+      <i class="fa-solid fa-bag-shopping text-lg"></i><span>Compras</span>
+    </button>
+    <button onclick="switchTab('turismo')" data-tab="turismo" class="nav-item flex flex-col items-center gap-0.5 text-[10px] font-medium text-gray-500 dark:text-gray-400">
+      <i class="fa-solid fa-camera text-lg"></i><span>Tours</span>
+    </button>
+    <button onclick="switchTab('gastronomia')" data-tab="gastronomia" class="nav-item flex flex-col items-center gap-0.5 text-[10px] font-medium text-gray-500 dark:text-gray-400">
+      <i class="fa-solid fa-utensils text-lg"></i><span>Comer</span>
+    </button>
+    <button onclick="switchTab('salud')" data-tab="salud" class="nav-item flex flex-col items-center gap-0.5 text-[10px] font-medium text-gray-500 dark:text-gray-400">
+      <i class="fa-solid fa-heart-pulse text-lg"></i><span>Salud</span>
+    </button>
+    <button onclick="switchTab('utilidades')" data-tab="utilidades" class="nav-item flex flex-col items-center gap-0.5 text-[10px] font-medium text-gray-500 dark:text-gray-400">
+      <i class="fa-solid fa-kit-medical text-lg"></i><span>SOS</span>
+    </button>
+  </nav>
+
+  <!-- ========================================== -->
+  <!-- JAVASCRIPT DE LA APLICACIÓN                -->
+  <!-- ========================================== -->
+  <script>
+    // Datos de Rutas de Transporte
+    const routesData = {
+      bolognesi: {
+        name: "Mercadillo Bolognesi",
+        lines: ["Ruta A", "Ruta B", "Ruta 202"],
+        timeCentro: "10 - 15 min",
+        timeTerminal: "12 - 18 min",
+        price: "S/ 1.20",
+        stepsCentro: "Toma la combi en Av. Bolognesi o Av. San Martín. Baja directamente frente al óvalo y corredor de Av. Coronel Mendoza.",
+        stepsTerminal: "Sal del terminal hacia la Av. Jorge Basadre y toma la Ruta 202 o A. Te dejará en la entrada principal del mercadillo."
+      },
+      "28julio": {
+        name: "Feria 28 de Julio",
+        lines: ["Ruta 202", "Ruta 11"],
+        timeCentro: "12 - 15 min",
+        timeTerminal: "10 - 15 min",
+        price: "S/ 1.20",
+        stepsCentro: "Aborda en el paradero de Calle Zela o Av. Bolognesi. El bus pasa por el óvalo Cusco hacia la Feria 28 de Julio.",
+        stepsTerminal: "Desde el paradero exterior del Terminal Terrestre aborda la Ruta 11 o 202 en dirección al norte."
+      },
+      tupac: {
+        name: "C.C. Túpac Amaru",
+        lines: ["Ruta B", "Ruta 10B"],
+        timeCentro: "10 min",
+        timeTerminal: "15 min",
+        price: "S/ 1.20",
+        stepsCentro: "Puedes caminar por Av. Coronel Mendoza (12 min) o tomar la Ruta B desde el Paseo Cívico.",
+        stepsTerminal: "Toma la Ruta 10B hacia el centro comercial pasando por el Mercado Grau."
+      },
+      gamarra: {
+        name: "Mercadillo Gamarra (Albarracín)",
+        lines: ["Ruta 202", "Ruta B"],
+        timeCentro: "20 - 25 min",
+        timeTerminal: "18 - 22 min",
+        price: "S/ 1.50",
+        stepsCentro: "Toma la combi rumbo al cono sur (Distrito Gregorio Albarracín) por Av. Municipal.",
+        stepsTerminal: "Cruza la avenida principal y aborda la Ruta 202 dirección sur hasta el Mercadillo Gamarra."
+      },
+      terminal: {
+        name: "Terminal Terrestre / Internacional",
+        lines: ["Ruta A", "Ruta 14"],
+        timeCentro: "12 - 15 min",
+        timeTerminal: "0 min",
+        price: "S/ 1.20",
+        stepsCentro: "Aborda en Av. Bolognesi o Calle Patricio Meléndez rumbo a la Av. Industrial / Hipólito Unanue.",
+        stepsTerminal: "¡Ya te encuentras en el Terminal Terrestre!"
+      },
+      alto: {
+        name: "Complejo Alto de la Alianza",
+        lines: ["Ruta 10B", "Taxi recomendado"],
+        timeCentro: "15 - 20 min",
+        timeTerminal: "20 - 25 min",
+        price: "S/ 1.50 (Combi) / S/ 10 (Taxi)",
+        stepsCentro: "Toma la combi en el centro hacia la salida a Tarata (Cerro Intiorko). Para mayor comodidad, recomendamos taxi.",
+        stepsTerminal: "Se sugiere tomar un radio taxi directo desde el terminal (S/ 12 aprox.) o combi hacia el centro y transbordo."
+      },
+      calientes: {
+        name: "Baños Termales de Calientes",
+        lines: ["Minivans Pachía / Calientes"],
+        timeCentro: "30 - 40 min",
+        timeTerminal: "40 - 45 min",
+        price: "S/ 3.50 - S/ 5.00",
+        stepsCentro: "Dirígete al paradero del Óvalo Cusco o Terminal Collasuyo donde salen minivans directas a Pachía y Calientes.",
+        stepsTerminal: "Toma una combi hacia el Óvalo Cusco y allí aborda el transporte directo al Valle Viejo."
+      }
+    };
+
+    let currentActiveTab = 'inicio';
+
+    // Cambio de pestañas SPA
+    function switchTab(tabId) {
+      currentActiveTab = tabId;
+      document.querySelectorAll('.tab-content').forEach(el => el.classList.remove('active'));
+      const target = document.getElementById('tab-' + tabId);
+      if (target) target.classList.add('active');
+
+      // Actualizar estado activo en navegación móvil y escritorio
+      document.querySelectorAll('.nav-item, .desktop-nav-item').forEach(btn => {
+        if (btn.dataset.tab === tabId) {
+          btn.classList.add('active');
+        } else {
+          btn.classList.remove('active');
+        }
+      });
+
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // Ir directamente a una ruta desde Compras
+    function goToRoute(destinationKey) {
+      switchTab('rutas');
+      document.getElementById('routeDestination').value = destinationKey;
+      filterRoute();
+    }
+
+    // Renderizar resultado de ruta
+    function filterRoute() {
+      const origin = document.getElementById('routeOrigin').value;
+      const dest = document.getElementById('routeDestination').value;
+      const data = routesData[dest];
+      const container = document.getElementById('routeResult');
+
+      const time = origin === 'Centro' ? data.timeCentro : data.timeTerminal;
+      const steps = origin === 'Centro' ? data.stepsCentro : data.stepsTerminal;
+
+      container.innerHTML = `
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-3">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-tacna-red dark:text-tacna-gold">Ruta sugerida</span>
+            <h3 class="text-xl font-extrabold">${origin} → ${data.name}</h3>
+          </div>
+          <div class="flex flex-wrap gap-1.5">
+            ${data.lines.map(l => `<span class="px-3 py-1 rounded-full bg-tacna-red text-white text-xs font-bold">${l}</span>`).join('')}
+          </div>
+        </div>
+        <p class="text-sm text-gray-700 dark:text-gray-200 mb-4 leading-relaxed">${steps}</p>
+        <div class="flex flex-wrap items-center gap-4 text-xs sm:text-sm font-semibold">
+          <span class="flex items-center gap-1.5 text-gray-700 dark:text-gray-200"><i class="fa-regular fa-clock text-tacna-gold"></i> Tiempo: <strong>${time}</strong></span>
+          <span class="flex items-center gap-1.5 text-gray-700 dark:text-gray-200"><i class="fa-solid fa-ticket text-tacna-gold"></i> Pasaje aprox.: <strong>${data.price}</strong></span>
+        </div>
+      `;
+    }
+
+    // Filtro en tiempo real para tarjetas (Taxis)
+    function filterCards(className, query) {
+      const q = query.toLowerCase();
+      document.querySelectorAll('.' + className).forEach(card => {
+        const text = card.innerText.toLowerCase();
+        card.style.display = text.includes(q) ? '' : 'none';
+      });
+    }
+
+    // Filtro Gastronomía / Hoteles
+    function filterGastro(category, btnEl) {
+      document.querySelectorAll('.gastro-filter-btn').forEach(b => {
+        b.classList.remove('bg-tacna-red', 'text-white');
+        b.classList.add('text-gray-600', 'dark:text-gray-300');
+      });
+      btnEl.classList.add('bg-tacna-red', 'text-white');
+      btnEl.classList.remove('text-gray-600', 'dark:text-gray-300');
+
+      document.querySelectorAll('.gastro-item').forEach(item => {
+        if (category === 'all' || item.dataset.category === category) {
+          item.style.display = 'block';
+        } else {
+          item.style.display = 'none';
+        }
+      });
+    }
+
+    // Filtro Salud y Servicios
+    function filterSalud(category, btnEl) {
+      document.querySelectorAll('.salud-filter-btn').forEach(b => {
+        b.classList.remove('bg-tacna-red', 'text-white');
+        b.classList.add('text-gray-600', 'dark:text-gray-300');
+      });
+      btnEl.classList.add('bg-tacna-red', 'text-white');
+      btnEl.classList.remove('text-gray-600', 'dark:text-gray-300');
+
+      document.querySelectorAll('.salud-item').forEach(item => {
+        if (category === 'all' || item.dataset.category === category) {
+          item.style.display = 'block';
+        } else {
+          item.style.display = 'none';
+        }
+      });
+    }
+
+    // Búsqueda global en Inicio
+    const quickIndex = [
+      { label: "Mercadillo Bolognesi", tab: "compras", icon: "fa-bag-shopping" },
+      { label: "Feria 28 de Julio", tab: "compras", icon: "fa-bag-shopping" },
+      { label: "C.C. Túpac Amaru", tab: "compras", icon: "fa-bag-shopping" },
+      { label: "Radio Taxi Tacna (WhatsApp)", tab: "rutas", icon: "fa-taxi" },
+      { label: "Cómo llegar al Terminal", tab: "rutas", icon: "fa-route" },
+      { label: "Baños Termales de Calientes", tab: "turismo", icon: "fa-camera" },
+      { label: "Picante a la Tacneña", tab: "gastronomia", icon: "fa-utensils" },
+      { label: "Hoteles en el centro", tab: "gastronomia", icon: "fa-hotel" },
+      { label: "Ópticas y lentes en Tacna", tab: "salud", icon: "fa-glasses" },
+      { label: "Odontología y dentistas", tab: "salud", icon: "fa-tooth" },
+      { label: "Clínicas y médicos 24h", tab: "salud", icon: "fa-heart-pulse" },
+      { label: "Conversor Soles / Pesos / USD", tab: "utilidades", icon: "fa-coins" },
+      { label: "Emergencias Policía / Serenazgo", tab: "utilidades", icon: "fa-phone" }
+    ];
+
+    function handleGlobalSearch(value) {
+      const box = document.getElementById('globalSearchResults');
+      const q = value.trim().toLowerCase();
+      if (!q) {
+        box.classList.add('hidden');
+        return;
+      }
+      const matches = quickIndex.filter(item => item.label.toLowerCase().includes(q));
+      if (matches.length === 0) {
+        box.innerHTML = `<p class="text-xs text-gray-500 p-2">No se encontraron resultados para "${value}".</p>`;
+      } else {
+        box.innerHTML = matches.map(m => `
+          <button onclick="switchTab('${m.tab}'); document.getElementById('globalSearchResults').classList.add('hidden');" class="w-full text-left px-3 py-2 rounded-xl hover:bg-gray-100 dark:hover:bg-gray-800 flex items-center gap-2.5 text-sm transition-colors">
+            <i class="fa-solid ${m.icon} text-tacna-red dark:text-tacna-gold w-4"></i>
+            <span>${m.label}</span>
+          </button>
+        `).join('');
+      }
+      box.classList.remove('hidden');
+    }
+
+    // Conversor de Moneda
+    const RATE_USD = 3.75; // 1 USD = 3.75 PEN
+    const RATE_CLP = 0.0039; // 1 CLP = 0.0039 PEN (1000 CLP = 3.90 PEN)
+
+    function convertCurrency(source) {
+      const penInput = document.getElementById('currPEN');
+      const clpInput = document.getElementById('currCLP');
+      const usdInput = document.getElementById('currUSD');
+
+      let pen = 0;
+      if (source === 'PEN') pen = parseFloat(penInput.value) || 0;
+      if (source === 'CLP') pen = (parseFloat(clpInput.value) || 0) * RATE_CLP;
+      if (source === 'USD') pen = (parseFloat(usdInput.value) || 0) * RATE_USD;
+
+      if (source !== 'PEN') penInput.value = pen.toFixed(2);
+      if (source !== 'CLP') clpInput.value = Math.round(pen / RATE_CLP);
+      if (source !== 'USD') usdInput.value = (pen / RATE_USD).toFixed(2);
+    }
+
+    // Modo Oscuro / Claro
+    function toggleTheme() {
+      const html = document.documentElement;
+      html.classList.toggle('dark');
+      localStorage.setItem('tacnaGoTheme', html.classList.contains('dark') ? 'dark' : 'light');
+    }
+
+    // ==========================================
+    // SISTEMA DE EDICIÓN (PANEL ADMINISTRADOR)
+    // ==========================================
+    const ADMIN_PASS = 'placebo20';
+    let isEditorMode = false;
+
+    function openAdminModal() {
+      document.getElementById('adminPasswordError').classList.add('hidden');
+      document.getElementById('adminPasswordInput').value = '';
+      document.getElementById('adminLoginModal').classList.remove('hidden');
+      setTimeout(() => document.getElementById('adminPasswordInput').focus(), 100);
+    }
+
+    function closeAdminModal() {
+      document.getElementById('adminLoginModal').classList.add('hidden');
+    }
+
+    function verifyAdminPassword(e) {
+      e.preventDefault();
+      const input = document.getElementById('adminPasswordInput').value;
+      if (input === ADMIN_PASS) {
+        closeAdminModal();
+        enterEditorMode();
+      } else {
+        document.getElementById('adminPasswordError').classList.remove('hidden');
+      }
+    }
+
+    function enterEditorMode() {
+      isEditorMode = true;
+      document.body.classList.add('editor-mode-active');
+      document.getElementById('adminEditorBar').classList.remove('hidden');
+      enableContentEditable(true);
+      updateStatus('Modo edición activo. Todo cambio se guarda automáticamente.');
+    }
+
+    function exitEditorMode() {
+      isEditorMode = false;
+      document.body.classList.remove('editor-mode-active');
+      document.getElementById('adminEditorBar').classList.add('hidden');
+      enableContentEditable(false);
+    }
+
+    function enableContentEditable(enable) {
+      const main = document.querySelector('main');
+      if (!main) return;
+      const targets = main.querySelectorAll('h1, h2, h3, p, span, strong, li, a:not(.editor-delete-btn)');
+      targets.forEach(el => {
+        if (enable) {
+          // Evitar volver editable botones internos de edición o inputs
+          if (el.closest('.editor-add-bar') || el.closest('.editor-delete-btn')) return;
+          el.setAttribute('contenteditable', 'true');
+          el.setAttribute('spellcheck', 'false');
+        } else {
+          el.removeAttribute('contenteditable');
+          el.removeAttribute('spellcheck');
+        }
+      });
+    }
+
+    function updateStatus(msg) {
+      const el = document.getElementById('editorStatusText');
+      if (el) el.textContent = msg;
+    }
+
+    function saveDraft() {
+      if (!isEditorMode) return;
+      updateStatus('Guardando cambios localmente...');
+      // Guardamos el contenido principal en localStorage (sin contenteditable)
+      const mainClone = document.querySelector('main').cloneNode(true);
+      mainClone.querySelectorAll('[contenteditable]').forEach(el => el.removeAttribute('contenteditable'));
+      try {
+        localStorage.setItem('tacnaGoDraftMain', mainClone.innerHTML);
+        updateStatus('Cambios guardados en borrador (' + new Date().toLocaleTimeString() + ')');
+      } catch (err) {
+        updateStatus('Cambios listos para exportar HTML');
+      }
+    }
+
+    // Escuchar ediciones en tiempo real
+    document.addEventListener('input', (e) => {
+      if (isEditorMode && e.target.closest('main')) {
+        saveDraft();
+      }
+    });
+
+    // Añadir cuadros según la sección
+    function addCardToCurrentTab() {
+      const map = {
+        inicio: ['grid-inicio-tips', 'tip'],
+        rutas: ['grid-taxis', 'taxi'],
+        compras: ['grid-compras', 'compras'],
+        turismo: ['grid-turismo-lugares', 'turismo'],
+        gastronomia: ['grid-gastro', 'gastro'],
+        salud: ['grid-salud', 'salud'],
+        utilidades: ['grid-util-info', 'info']
+      };
+      const pair = map[currentActiveTab] || ['grid-util-info', 'info'];
+      addCardToGrid(pair[0], pair[1]);
+    }
+
+    function addCardToGrid(gridId, type) {
+      const grid = document.getElementById(gridId);
+      if (!grid) return;
+
+      let html = '';
+      if (type === 'tip') {
+        html = `
+          <div class="editable-card-wrapper p-4 rounded-2xl bg-orange-50/70 dark:bg-gray-800/80 border border-orange-100 dark:border-gray-700">
+            <button type="button" onclick="this.parentElement.remove(); saveDraft();" class="editor-delete-btn" title="Eliminar cuadro"><i class="fa-solid fa-trash"></i></button>
+            <div class="flex items-center gap-2 font-bold text-tacna-red dark:text-tacna-sand mb-1.5">
+              <i class="fa-solid fa-star"></i> Nuevo Tip
+            </div>
+            <p class="text-xs sm:text-sm text-gray-600 dark:text-gray-300">Haz clic aquí para escribir la recomendación para el turista.</p>
+          </div>`;
+      } else if (type === 'taxi') {
+        html = `
+          <div class="taxi-card editable-card-wrapper bg-white dark:bg-gray-900 rounded-2xl p-5 shadow-sm border border-gray-100 dark:border-gray-800 flex flex-col justify-between">
+            <button type="button" onclick="this.parentElement.remove(); saveDraft();" class="editor-delete-btn" title="Eliminar cuadro"><i class="fa-solid fa-trash"></i></button>
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="px-2.5 py-1 rounded-full bg-green-100 dark:bg-green-900/40 text-green-700 dark:text-green-400 text-[11px] font-bold">24 Horas</span>
+                <span class="text-amber-500 text-xs font-bold"><i class="fa-solid fa-star"></i> 5.0</span>
+              </div>
+              <h3 class="font-bold text-lg mb-1">Nuevo Radio Taxi</h3>
+              <p class="text-xs text-gray-500 dark:text-gray-400 mb-3">Descripción del servicio y cobertura.</p>
+              <div class="space-y-1.5 text-xs bg-gray-50 dark:bg-gray-800 p-3 rounded-xl mb-4">
+                <div class="flex justify-between"><span>Centro → Mercadillos</span><strong class="text-tacna-red dark:text-tacna-sand">S/ 7.00</strong></div>
+                <div class="flex justify-between"><span>Centro → Terminal</span><strong class="text-tacna-red dark:text-tacna-sand">S/ 8.00</strong></div>
+              </div>
+            </div>
+            <a href="https://wa.me/51999999999" target="_blank" rel="noopener" class="w-full py-2.5 rounded-xl bg-green-600 hover:bg-green-700 text-white text-sm font-semibold flex items-center justify-center gap-2 transition-colors">
+              <i class="fa-brands fa-whatsapp text-lg"></i> Pedir por WhatsApp
+            </a>
+          </div>`;
+      } else if (type === 'compras') {
+        html = `
+          <article class="editable-card-wrapper bg-white dark:bg-gray-900 rounded-3xl overflow-hidden shadow-sm border border-gray-100 dark:border-gray-800 flex flex-col">
+            <button type="button" onclick="this.parentElement.remove(); saveDraft();" class="editor-delete-btn" title="Eliminar cuadro"><i class="fa-solid fa-trash"></i></button>
+            <img src="https://placehold.co/800x400/8E2420/FFFFFF?text=Nuevo+Mercadillo" alt="Nuevo Mercadillo" class="h-44 w-full object-cover">
+            <div class="p-5 flex-1 flex flex-col">
+              <div class="flex items-center justify-between mb-2">
+                <span class="px-2.5 py-0.5 rounded-full bg-red-100 dark:bg-red-950/60 text-tacna-red dark:text-red-300 text-xs font-bold">Nuevo</span>
+                <span class="text-xs text-gray-500"><i class="fa-regular fa-clock"></i> 9:00 - 20:00</span>
+              </div>
+              <h3 class="text-lg font-bold mb-1">Nueva Tienda o Galería</h3>
+              <p class="text-xs text-gray-600 dark:text-gray-300 mb-3">Edita aquí los productos que ofrece y su dirección.</p>
+              <div class="mt-auto pt-3 border-t border-gray-100 dark:border-gray-800 flex items-center justify-between text-xs">
+                <span class="text-gray-500 dark:text-gray-400"><i class="fa-solid fa-bus text-tacna-red"></i> Rutas: Centro</span>
+                <button onclick="switchTab('rutas')" class="font-bold text-tacna-red dark:text-tacna-gold hover:underline">Ver ruta →</button>
+              </div>
+            </div>
+          </article>`;
+      } else if (type === 'turismo') {
+        html = `
+          <div class="editable-card-wrapper bg-white dark:bg-gray-900 rounded-2xl overflow-hidden shadow-sm border border-gray-100 dark:border-gray-800">
+            <button type="button" onclick="this.parentElement.remove(); saveDraft();" class="editor-delete-btn" title="Eliminar cuadro"><i class="fa-solid fa-trash"></i></button>
+            <img src="https://placehold.co/800x400/6E1423/FFFFFF?text=Nuevo+Lugar+Turistico" alt="Nuevo Lugar" class="h-40 w-full object-cover">
+            <div class="p-4">
+              <h3 class="font-bold text-base">Nuevo Lugar Turístico</h3>
+              <p class="text-xs text-gray-500 dark:text-gray-400 mt-1">Escribe la descripción e información útil para el visitante.</p>
+            </div>
+          </div>`;
+      } else if (type === 'agencia') {
+        html = `
+          <div class="editable-card-wrapper bg-white dark:bg-gray-900 rounded-2xl p-5 shadow-sm border border-gray-100 dark:border-gray-800 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <button type="button" onclick="this.parentElement.remove(); saveDraft();" class="editor-delete-btn" title="Eliminar cuadro"><i class="fa-solid fa-trash"></i></button>
+            <div>
+              <h3 class="font-bold text-lg">Nueva Agencia de Turismo</h3>
+              <p class="text-xs text-gray-500 dark:text-gray-400 mb-2">Tours disponibles y servicios incluidos.</p>
+              <span class="inline-block px-3 py-1 rounded-full bg-amber-100 dark:bg-amber-950/60 text-amber-800 dark:text-amber-300 text-xs font-bold">Desde S/ 50 por persona</span>
+            </div>
+            <a href="https://wa.me/51999999999" target="_blank" rel="noopener" class="px-5 py-2.5 rounded-xl bg-green-600 hover:bg-green-700 text-white text-sm font-semibold flex items-center justify-center gap-2 whitespace-nowrap">
+              <i class="fa-brands fa-whatsapp text-lg"></i> Reservar
+            </a>
+          </div>`;
+      } else if (type === 'gastro') {
+        html = `
+          <div class="gastro-item editable-card-wrapper" data-category="restaurante">
+            <button type="button" onclick="this.parentElement.remove(); saveDraft();" class="editor-delete-btn" title="Eliminar cuadro"><i class="fa-solid fa-trash"></i></button>
+            <div class="bg-white dark:bg-gray-900 rounded-3xl overflow-hidden shadow-sm border border-gray-100 dark:border-gray-800 h-full flex flex-col">
+              <img src="https://placehold.co/800x400/C59B27/FFFFFF?text=Nuevo+Restaurante+o+Hotel" alt="Nuevo Local" class="h-44 w-full object-cover">
+              <div class="p-5 flex-1 flex flex-col">
+                <div class="flex justify-between items-center mb-2">
+                  <span class="px-2.5 py-0.5 rounded-full bg-orange-100 dark:bg-orange-950/60 text-orange-700 dark:text-orange-300 text-xs font-bold">Restaurante</span>
+                  <span class="text-xs font-bold text-gray-700 dark:text-gray-300">S/ 25 - S/ 50</span>
+                </div>
+                <h3 class="font-bold text-lg">Nuevo Local</h3>
+                <p class="text-xs text-gray-500 dark:text-gray-400 mb-3">Escribe la especialidad o servicios del restaurante / hotel.</p>
+                <a href="https://wa.me/51999999999" target="_blank" rel="noopener" class="mt-auto py-2 rounded-xl bg-green-600 hover:bg-green-700 text-white text-xs font-bold flex items-center justify-center gap-1.5">
+                  <i class="fa-brands fa-whatsapp text-sm"></i> Consultar / Reservar
+                </a>
+              </div>
+            </div>
+          </div>`;
+      } else if (type === 'salud') {
+        html = `
+          <div class="salud-item editable-card-wrapper" data-category="clinica">
+            <button type="button" onclick="this.parentElement.remove(); saveDraft();" class="editor-delete-btn" title="Eliminar cuadro"><i class="fa-solid fa-trash"></i></button>
+            <div class="bg-white dark:bg-gray-900 rounded-3xl overflow-hidden shadow-sm border border-gray-100 dark:border-gray-800 h-full flex flex-col">
+              <img src="https://placehold.co/800x400/8E2420/FFFFFF?text=Nuevo+Servicio+de+Salud" alt="Nuevo Servicio" class="h-44 w-full object-cover">
+              <div class="p-5 flex-1 flex flex-col">
+                <div class="flex justify-between items-center mb-2">
+                  <span class="px-2.5 py-0.5 rounded-full bg-teal-100 dark:bg-teal-950/60 text-teal-700 dark:text-teal-300 text-xs font-bold">Servicio</span>
+                  <span class="text-xs font-bold text-gray-700 dark:text-gray-300">Horario</span>
+                </div>
+                <h3 class="font-bold text-lg">Nuevo Centro de Salud</h3>
+                <p class="text-xs text-gray-500 dark:text-gray-400 mb-3">Descripción de especialidades y dirección en Tacna.</p>
+                <a href="https://wa.me/51999999999" target="_blank" rel="noopener" class="mt-auto py-2 rounded-xl bg-green-600 hover:bg-green-700 text-white text-xs font-bold flex items-center justify-center gap-1.5">
+                  <i class="fa-brands fa-whatsapp text-sm"></i> Consultar por WhatsApp
+                </a>
+              </div>
+            </div>
+          </div>`;
+      } else if (type === 'emergencia') {
+        html = `
+          <a href="tel:000" class="editable-card-wrapper p-4 rounded-2xl bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 flex items-center justify-between hover:bg-gray-100 transition-colors">
+            <button type="button" onclick="event.preventDefault(); this.parentElement.remove(); saveDraft();" class="editor-delete-btn" title="Eliminar cuadro"><i class="fa-solid fa-trash"></i></button>
+            <div>
+              <p class="font-bold text-sm">Nuevo Contacto</p>
+              <p class="text-xs text-gray-500 dark:text-gray-400">Descripción breve</p>
+            </div>
+            <span class="px-3 py-1 rounded-full bg-tacna-red text-white text-xs font-bold">Llamar</span>
+          </a>`;
+      } else {
+        html = `
+          <div class="editable-card-wrapper bg-white dark:bg-gray-900 p-5 rounded-2xl border border-gray-100 dark:border-gray-800 shadow-sm">
+            <button type="button" onclick="this.parentElement.remove(); saveDraft();" class="editor-delete-btn" title="Eliminar cuadro"><i class="fa-solid fa-trash"></i></button>
+            <h3 class="font-bold mb-2 flex items-center gap-2 text-tacna-red dark:text-tacna-sand"><i class="fa-solid fa-circle-info"></i> Nuevo Cuadro</h3>
+            <p class="text-xs text-gray-600 dark:text-gray-300">Haz clic para editar el contenido de esta tarjeta informativa.</p>
+          </div>`;
+      }
+
+      const temp = document.createElement('div');
+      temp.innerHTML = html.trim();
+      const newCard = temp.firstChild;
+      grid.appendChild(newCard);
+      enableContentEditable(true);
+      saveDraft();
+      newCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+
+    // Guardar y Exportar el archivo HTML completo con todos los cambios
+    function saveAndExportHTML() {
+      saveDraft();
+
+      // Clonar todo el documento actual
+      const docClone = document.documentElement.cloneNode(true);
+
+      // Limpiar estado de edición en el clon exportado para que se abra limpio en otro navegador
+      const bodyClone = docClone.querySelector('body');
+      if (bodyClone) {
+        bodyClone.classList.remove('editor-mode-active');
+      }
+      const barClone = docClone.querySelector('#adminEditorBar');
+      if (barClone) barClone.classList.add('hidden');
+      const modalClone = docClone.querySelector('#adminLoginModal');
+      if (modalClone) modalClone.classList.add('hidden');
+
+      docClone.querySelectorAll('[contenteditable]').forEach(el => {
+        el.removeAttribute('contenteditable');
+        el.removeAttribute('spellcheck');
+      });
+
+      const fullHTML = '<!DOCTYPE html>\n' + docClone.outerHTML;
+      const blob = new Blob([fullHTML], { type: 'text/html;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'Go Tacna - Editado.html';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+
+      updateStatus('¡Archivo HTML exportado con éxito!');
+    }
+
+    // Inicialización
+    window.addEventListener('DOMContentLoaded', () => {
+      if (localStorage.getItem('tacnaGoTheme') === 'dark') {
+        document.documentElement.classList.add('dark');
+      }
+      filterRoute();
+      convertCurrency('PEN');
+    });
+  </script>
+
+</body></html>
